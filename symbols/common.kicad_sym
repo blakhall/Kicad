@@ -5680,7 +5680,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/ltc2634.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5691,7 +5691,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quad 12-bit rail-to-rail SPI DAC, internal 1.25V ref, 2.5V full scale, power-on reset to zero, MSOP-10 EP"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5761,7 +5761,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Analog Devices"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

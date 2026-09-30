@@ -511,7 +511,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Converter_DCDC:Converter_DCDC_Murata_MEE3SxxxxSC_THT"
+		(property "Footprint" "power_dcdc:Converter_DCDC_muRata_MEV1SxxxxSC_THT"
 			(at -26.67 -6.35 0)
 			(effects
 				(font
@@ -521,7 +521,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://power.murata.com/pub/data/power/ncl/kdc_mee3.pdf"
+		(property "Datasheet" "https://www.murata.com/products/productdata/8807029899294/kdc-mev.pdf"
 			(at 26.67 -7.62 0)
 			(effects
 				(font
@@ -531,7 +531,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Isolated 1W Single Output DC-DC Converters"
+		(property "Description" "Isolated 1W DC-DC converter, 5V in, 5V/200mA out, 3kVDC, SIP-7 (pins 1,2,5,7)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -540,7 +540,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Murata"
+		(property "Manufacturer" "Murata Power Solutions"
 			(at 0 0 0)
 			(effects
 				(font
@@ -567,7 +567,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "Converter*DCDC*Murata*MEE3SxxxxSC*THT*"
+		(property "ki_fp_filters" "Converter*DCDC*muRata*MEV1SxxxxSC*THT*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -576,7 +576,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "MEV1S0505SC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -595,7 +595,7 @@
 						)
 					)
 				)
-				(number "2"
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -613,7 +613,7 @@
 						)
 					)
 				)
-				(number "1"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
