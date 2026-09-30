@@ -3685,7 +3685,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNumber" " NPTC051KFXC-RC"
+		(property "PartNumber" "NPTC051KFXC-RC"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4291,7 +4291,7 @@
 				(hide yes)
 			)
 		)
-		(property "PartNumber" ""
+		(property "PartNumber" "SMW250-04"
 			(at 0 0 0)
 			(effects
 				(font
@@ -4299,7 +4299,7 @@
 				) hide
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Yeonho Electronics"
 			(at 0 0 0)
 			(effects
 				(font
