@@ -6395,7 +6395,7 @@
     (effects
       (font
         (size 1 1))))
-  (property "Footprint" "Diode_SMD:D_SOD-523"
+  (property "Footprint" "common_gen:ESD321_DYA_SOD-523"
     (at 0 0 0)
     (effects
       (font
