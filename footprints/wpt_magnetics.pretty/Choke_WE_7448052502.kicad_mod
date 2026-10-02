@@ -188,4 +188,15 @@
 		(layers *.Cu *.Mask)
 		(drill 2.900)
 	)
+	(model "${KICAD_GITHUB}/3dmodels/wpt_magnetics/Choke_WE_7448052502.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

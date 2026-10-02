@@ -8,107 +8,168 @@
 	(property "Reference" "REF**"
 		(at -2.610 -14.650 0)
 		(layer "F.SilkS")
-		(effects (font (size 1 1) (thickness 0.15)))
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
 	)
 	(property "Value" "Relay_SPDT_TE_T9AS5D12-5_L32.5xW27.4mm"
 		(at -2.610 15.750 0)
 		(layer "F.Fab")
-		(effects (font (size 1 1) (thickness 0.15)))
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
 	)
 	(property "Footprint" ""
 		(at 0 0 0)
 		(layer "F.Fab")
-		(effects (font (size 1 1) (thickness 0.15)) (hide yes))
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(hide yes)
+		)
 	)
 	(attr through_hole)
 	(fp_line
 		(start -19.400 -13.650)
 		(end 14.150 -13.650)
-		(stroke (width 0.050) (type solid))
+		(stroke
+			(width 0.050)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 	)
 	(fp_line
 		(start 14.150 -13.650)
 		(end 14.150 14.750)
-		(stroke (width 0.050) (type solid))
+		(stroke
+			(width 0.050)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 	)
 	(fp_line
 		(start 14.150 14.750)
 		(end -19.400 14.750)
-		(stroke (width 0.050) (type solid))
+		(stroke
+			(width 0.050)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 	)
 	(fp_line
 		(start -19.400 14.750)
 		(end -19.400 -13.650)
-		(stroke (width 0.050) (type solid))
+		(stroke
+			(width 0.050)
+			(type solid)
+		)
 		(layer "F.CrtYd")
 	)
 	(fp_line
 		(start -16.870 -13.160)
 		(end 13.650 -13.160)
-		(stroke (width 0.100) (type solid))
+		(stroke
+			(width 0.100)
+			(type solid)
+		)
 		(layer "F.Fab")
 	)
 	(fp_line
 		(start 13.650 -13.160)
 		(end 13.650 14.270)
-		(stroke (width 0.100) (type solid))
+		(stroke
+			(width 0.100)
+			(type solid)
+		)
 		(layer "F.Fab")
 	)
 	(fp_line
 		(start 13.650 14.270)
 		(end -18.870 14.270)
-		(stroke (width 0.100) (type solid))
+		(stroke
+			(width 0.100)
+			(type solid)
+		)
 		(layer "F.Fab")
 	)
 	(fp_line
 		(start -18.870 14.270)
 		(end -18.870 -11.160)
-		(stroke (width 0.100) (type solid))
+		(stroke
+			(width 0.100)
+			(type solid)
+		)
 		(layer "F.Fab")
 	)
 	(fp_line
 		(start -18.870 -11.160)
 		(end -16.870 -13.160)
-		(stroke (width 0.100) (type solid))
+		(stroke
+			(width 0.100)
+			(type solid)
+		)
 		(layer "F.Fab")
 	)
 	(fp_line
 		(start -17.100 -13.350)
 		(end 13.850 -13.350)
-		(stroke (width 0.120) (type solid))
+		(stroke
+			(width 0.120)
+			(type solid)
+		)
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start 13.850 -13.350)
 		(end 13.850 14.450)
-		(stroke (width 0.120) (type solid))
+		(stroke
+			(width 0.120)
+			(type solid)
+		)
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start 13.850 14.450)
 		(end -19.100 14.450)
-		(stroke (width 0.120) (type solid))
+		(stroke
+			(width 0.120)
+			(type solid)
+		)
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start -19.100 14.450)
 		(end -19.100 -11.350)
-		(stroke (width 0.120) (type solid))
+		(stroke
+			(width 0.120)
+			(type solid)
+		)
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start -19.100 -11.350)
 		(end -17.100 -13.350)
-		(stroke (width 0.120) (type solid))
+		(stroke
+			(width 0.120)
+			(type solid)
+		)
 		(layer "F.SilkS")
 	)
 	(fp_circle
 		(center -20.100 -5.080)
 		(end -19.600 -5.080)
-		(stroke (width 0.120) (type solid))
+		(stroke
+			(width 0.120)
+			(type solid)
+		)
 		(fill solid)
 		(layer "F.SilkS")
 	)
@@ -143,12 +204,14 @@
 		(drill 2.000)
 	)
 	(model "${KICAD_GITHUB}/3dmodels/power_gen/T9AS5D12-5.step"
-		(offset (xyz 0.0000 0.0000 0.0000))
+		(offset
+			(xyz 0 0 0)
+		)
 		(scale
-			(xyz 1.0000 1.0000 1.0000)
+			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0.0000 0.0000 0.0000)
+			(xyz 0 0 0)
 		)
 	)
 )

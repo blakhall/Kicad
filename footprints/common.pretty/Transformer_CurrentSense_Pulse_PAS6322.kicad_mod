@@ -296,4 +296,15 @@
 		(uuid "d0124a01-1001-4001-8001-000000000023")
 	)
 	(embedded_fonts no)
+	(model "${KICAD_GITHUB}/3dmodels/common/Transformer_CurrentSense_Pulse_PAS6322_P919C.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "pcbnew")
 	(layer "F.Cu")
-	(descr "TDK S14K350 standard straight leads; nominal x pitch7.5mm,y offset2.2mm per2018 SIOV p17; body15.5x5.6 max,height19max; wire0.8+/-0.05,hole1.1mm. Leads must be formed without stressing coating to nominal insertion geometry;no3D.")
+	(descr "TDK B72214S0351K101/S14K350 supplied body. Assembly lead forming from A1.8 to A2.2; pitch7.5,hole1.1,body height19; leads trimmed3.3. Forming/clearance requires assembly confirmation.")
 	(attr through_hole)
 	(property "Reference" "REF**"
 		(at 3.75 -3.4000000000000004)
@@ -73,5 +73,16 @@
 		(size 2.2 2.2)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD_GITHUB}/3dmodels/common/RV_Disc_D15.5_W5.6_P7.5_A2.2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 )

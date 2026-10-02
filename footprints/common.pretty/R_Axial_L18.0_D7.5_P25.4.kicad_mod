@@ -2,7 +2,7 @@
 	(version 20260206)
 	(generator "pcbnew")
 	(layer "F.Cu")
-	(descr "Axial wirewound body18x7.5mm max; assembly formed P25.4mm; lead0.8+/-0.03,finished hole1.1mm. Verify forming and body standoff in assembly. Vishay AC05 document28730 p10. No unverified3D.")
+	(descr "Standard simplified axial 5W model; body18x7.5mm,wire0.8,pitch25.4. Existing Vishay AC05 electrical selection unchanged; formed-lead representation.")
 	(attr through_hole)
 	(property "Reference" "REF**"
 		(at 0 -5.6)
@@ -73,5 +73,16 @@
 		(size 2.4 2.4)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KICAD_GITHUB}/3dmodels/common/R_Axial_L18.0_D7.5_P25.4.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
 	)
 )

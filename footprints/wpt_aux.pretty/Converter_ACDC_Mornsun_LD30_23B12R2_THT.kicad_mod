@@ -76,4 +76,15 @@
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 	)
+	(model "${KICAD_GITHUB}/3dmodels/wpt_aux/Converter_ACDC_Mornsun_LD30_23B12R2_THT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

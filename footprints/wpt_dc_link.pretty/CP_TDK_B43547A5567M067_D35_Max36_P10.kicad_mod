@@ -3964,4 +3964,11 @@
     (drill 2)
     (layers "*.Cu" "*.Mask")
     (remove_unused_layers no))
-  (embedded_fonts no))
+  (embedded_fonts no)
+  (model "${KICAD_GITHUB}/3dmodels/wpt_dc_link/CP_TDK_B43547A5567M067_D35_Max36_P10_BodyEnvelope.step"
+    (offset
+      (xyz 0 0 0))
+    (scale
+      (xyz 1 1 1))
+    (rotate
+      (xyz 0 0 0))))

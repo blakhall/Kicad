@@ -246,4 +246,15 @@
 		(uuid "dc8fb076-d6c7-424f-bbc5-0e7d66c58f8d")
 	)
 	(embedded_fonts no)
+	(model "${KICAD_GITHUB}/3dmodels/wpt_magnetics/Choke_KEMET_SCF29XV_150_1R7A015JV.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

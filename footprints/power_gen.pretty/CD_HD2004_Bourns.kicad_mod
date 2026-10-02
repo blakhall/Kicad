@@ -102,4 +102,15 @@
 		(size 1.2 1.2)
 		(layers "F.Cu" "F.Paste" "F.Mask")
 	)
+	(model "${KICAD_GITHUB}/3dmodels/common/CD-HD2004L.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
