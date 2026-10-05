@@ -1,0 +1,186 @@
+(footprint "SMM-104-02-L-S" (version 20241229) (generator "pcbnew") (layer "F.Cu")
+    (descr "Samtec SMM-104-02-L-S, 4 contacts, 2.00mm pitch; mating TMM 0.50mm square post; manufacturer recommended 1.02x2.29mm alternating SMT lands, no LC locating holes; pad-1 origin.") (tags "Samtec SMM 2.00mm low-profile socket")
+    (attr smd )
+    (property "Reference" "REF**" (at 0 -6) (layer "F.SilkS") (effects (font (size .8 .8) (thickness .12))))
+    (property "Value" "SMM-104-02-L-S" (at 0 4) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1)) (hide yes)))
+    (fp_line
+	(start -1.000000 -2.524)
+	(end 7.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 7.000000 -2.524)
+	(end 7.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 7.000000 -0.524)
+	(end -1.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -1.000000 -0.524)
+	(end -1.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "1" smd roundrect
+	(at 0 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start -0.250000 -0.524)
+	(end 0.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 0.250000 -0.524)
+	(end 0.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 0.250000 0.635)
+	(end -0.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -0.250000 0.635)
+	(end -0.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "2" smd roundrect
+	(at 2 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 1.750000 -3.683)
+	(end 2.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 2.250000 -3.683)
+	(end 2.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 2.250000 -2.524)
+	(end 1.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 1.750000 -2.524)
+	(end 1.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "3" smd roundrect
+	(at 4 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 3.750000 -0.524)
+	(end 4.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 4.250000 -0.524)
+	(end 4.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 4.250000 0.635)
+	(end 3.750000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 3.750000 0.635)
+	(end 3.750000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "4" smd roundrect
+	(at 6 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 5.750000 -3.683)
+	(end 6.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 6.250000 -3.683)
+	(end 6.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 6.250000 -2.524)
+	(end 5.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 5.750000 -2.524)
+	(end 5.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -1.000000 -0.524)
+	(end -0.550000 -0.974)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -1.250000 -4.444)
+	(end 7.250000 -4.444)
+	(stroke (width 0.05) (type solid))
+	(layer "F.CrtYd")
+)(fp_line
+	(start 7.250000 -4.444)
+	(end 7.250000 1.396)
+	(stroke (width 0.05) (type solid))
+	(layer "F.CrtYd")
+)(fp_line
+	(start 7.250000 1.396)
+	(end -1.250000 1.396)
+	(stroke (width 0.05) (type solid))
+	(layer "F.CrtYd")
+)(fp_line
+	(start -1.250000 1.396)
+	(end -1.250000 -4.444)
+	(stroke (width 0.05) (type solid))
+	(layer "F.CrtYd")
+)(fp_line
+	(start -1.120000 -2.644)
+	(end -0.770000 -2.644)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -1.120000 -2.644)
+	(end -1.120000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 7.120000 -2.644)
+	(end 7.120000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 7.120000 -0.404)
+	(end 6.770000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -0.900000 -0.024)
+	(end -1.100000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -1.100000 0.176)
+	(end -0.700000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -0.700000 0.176)
+	(end -0.900000 -0.024)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_text user "${REFERENCE}" (at 3 -1.524) (layer "F.Fab") (effects (font (size 0.5 0.5) (thickness .1))))(model "${KICAD_GITHUB}/3dmodels/connectors/SMM-104-02-L-S.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))
