@@ -1,0 +1,436 @@
+(footprint "GateDriver_UCC21551_50x30_TMM_2_2_6_SMD" (version 20241229) (generator "pcbnew") (layer "F.Cu")
+    (descr "Integrated HIGH/LOW/CONTROL host interface: two SMM-102-02-L-S and one SMM-106-02-L-S; row origins X=0,14,33mm; 10 contacts J1_1..J3_6; actual 2026-10-04 50x30mm gate board assembly model.") (tags "Samtec SMM 2.00mm low-profile socket")
+    (attr smd exclude_from_pos_files)
+    (property "Reference" "REF**" (at 0 -7) (layer "F.SilkS") (effects (font (size .8 .8) (thickness .12))))
+    (property "Value" "GateDriver_UCC21551_50x30_TMM_2_2_6" (at 0 4) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1)) (hide yes)))
+    (fp_line
+	(start -1.000000 -2.524)
+	(end 3.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 3.000000 -2.524)
+	(end 3.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 3.000000 -0.524)
+	(end -1.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -1.000000 -0.524)
+	(end -1.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J1_1" smd roundrect
+	(at 0 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start -0.250000 -0.524)
+	(end 0.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 0.250000 -0.524)
+	(end 0.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 0.250000 0.635)
+	(end -0.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -0.250000 0.635)
+	(end -0.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J1_2" smd roundrect
+	(at 2 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 1.750000 -3.683)
+	(end 2.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 2.250000 -3.683)
+	(end 2.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 2.250000 -2.524)
+	(end 1.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 1.750000 -2.524)
+	(end 1.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -1.000000 -0.524)
+	(end -0.550000 -0.974)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start -1.120000 -2.644)
+	(end -0.770000 -2.644)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -1.120000 -2.644)
+	(end -1.120000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 3.120000 -2.644)
+	(end 3.120000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 3.120000 -0.404)
+	(end 2.770000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -0.900000 -0.024)
+	(end -1.100000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -1.100000 0.176)
+	(end -0.700000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start -0.700000 0.176)
+	(end -0.900000 -0.024)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_text user "HIGH" (at 1 -5.124) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness .1))))(fp_line
+	(start 13.000000 -2.524)
+	(end 17.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 17.000000 -2.524)
+	(end 17.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 17.000000 -0.524)
+	(end 13.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 13.000000 -0.524)
+	(end 13.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J2_1" smd roundrect
+	(at 14 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 13.750000 -0.524)
+	(end 14.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 14.250000 -0.524)
+	(end 14.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 14.250000 0.635)
+	(end 13.750000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 13.750000 0.635)
+	(end 13.750000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J2_2" smd roundrect
+	(at 16 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 15.750000 -3.683)
+	(end 16.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 16.250000 -3.683)
+	(end 16.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 16.250000 -2.524)
+	(end 15.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 15.750000 -2.524)
+	(end 15.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 13.000000 -0.524)
+	(end 13.450000 -0.974)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 12.880000 -2.644)
+	(end 13.230000 -2.644)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 12.880000 -2.644)
+	(end 12.880000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 17.120000 -2.644)
+	(end 17.120000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 17.120000 -0.404)
+	(end 16.770000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 13.100000 -0.024)
+	(end 12.900000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 12.900000 0.176)
+	(end 13.300000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 13.300000 0.176)
+	(end 13.100000 -0.024)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_text user "LOW" (at 15 -5.124) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness .1))))(fp_line
+	(start 32.000000 -2.524)
+	(end 44.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 44.000000 -2.524)
+	(end 44.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 44.000000 -0.524)
+	(end 32.000000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 32.000000 -0.524)
+	(end 32.000000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J3_1" smd roundrect
+	(at 33 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 32.750000 -0.524)
+	(end 33.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 33.250000 -0.524)
+	(end 33.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 33.250000 0.635)
+	(end 32.750000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 32.750000 0.635)
+	(end 32.750000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J3_2" smd roundrect
+	(at 35 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 34.750000 -3.683)
+	(end 35.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 35.250000 -3.683)
+	(end 35.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 35.250000 -2.524)
+	(end 34.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 34.750000 -2.524)
+	(end 34.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J3_3" smd roundrect
+	(at 37 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 36.750000 -0.524)
+	(end 37.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 37.250000 -0.524)
+	(end 37.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 37.250000 0.635)
+	(end 36.750000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 36.750000 0.635)
+	(end 36.750000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J3_4" smd roundrect
+	(at 39 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 38.750000 -3.683)
+	(end 39.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 39.250000 -3.683)
+	(end 39.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 39.250000 -2.524)
+	(end 38.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 38.750000 -2.524)
+	(end 38.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J3_5" smd roundrect
+	(at 41 0.0)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 40.750000 -0.524)
+	(end 41.250000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 41.250000 -0.524)
+	(end 41.250000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 41.250000 0.635)
+	(end 40.750000 0.635)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 40.750000 0.635)
+	(end 40.750000 -0.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(pad "J3_6" smd roundrect
+	(at 43 -3.048)
+	(size 1.02 2.29)
+	(layers "F.Cu" "F.Paste" "F.Mask")
+	(roundrect_rratio .1)
+)(fp_line
+	(start 42.750000 -3.683)
+	(end 43.250000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 43.250000 -3.683)
+	(end 43.250000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 43.250000 -2.524)
+	(end 42.750000 -2.524)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 42.750000 -2.524)
+	(end 42.750000 -3.683)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 32.000000 -0.524)
+	(end 32.450000 -0.974)
+	(stroke (width 0.1) (type solid))
+	(layer "F.Fab")
+)(fp_line
+	(start 31.880000 -2.644)
+	(end 32.230000 -2.644)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 31.880000 -2.644)
+	(end 31.880000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 44.120000 -2.644)
+	(end 44.120000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 44.120000 -0.404)
+	(end 43.770000 -0.404)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 32.100000 -0.024)
+	(end 31.900000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 31.900000 0.176)
+	(end 32.300000 0.176)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_line
+	(start 32.300000 0.176)
+	(end 32.100000 -0.024)
+	(stroke (width 0.12) (type solid))
+	(layer "F.SilkS")
+)(fp_text user "CONTROL" (at 38 -5.124) (layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness .1))))(fp_line (start -5.500000 -7.194000) (end 45.500000 -7.194000) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))(fp_line (start 45.500000 -7.194000) (end 45.500000 1.646000) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))(fp_line (start 45.500000 1.646000) (end -5.500000 1.646000) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))(fp_line (start -5.500000 1.646000) (end -5.500000 -7.194000) (stroke (width 0.05) (type solid)) (layer "F.CrtYd"))(fp_line (start -5.000000 -6.694000) (end 45.000000 -6.694000) (stroke (width 0.1) (type solid)) (layer "Dwgs.User"))(fp_line (start 45.000000 -6.694000) (end 45.000000 0.866000) (stroke (width 0.1) (type solid)) (layer "Dwgs.User"))(fp_line (start 45.000000 0.866000) (end -5.000000 0.866000) (stroke (width 0.1) (type solid)) (layer "Dwgs.User"))(fp_line (start -5.000000 0.866000) (end -5.000000 -6.694000) (stroke (width 0.1) (type solid)) (layer "Dwgs.User"))(fp_text user "GATE BOARD 50x30 VERTICAL" (at 20 -5) (layer "Dwgs.User") (effects (font (size 0.65 0.65) (thickness .1))))(fp_text user "J1_1 GH / J1_2 KS_H" (at 1 5) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness .1))))(fp_text user "J2_1 GL / J2_2 KS_L" (at 15 6) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness .1))))(fp_text user "J3: 12V, ehi, eli, PG_OK, GND, EN" (at 35 5) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness .1))))(model "${KICAD_GITHUB}/3dmodels/connectors/GateDriver_UCC21551_50x30_TMM_2_2_6_SMD.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))
