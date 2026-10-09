@@ -1,0 +1,213 @@
+(footprint "Wurth_WE-SL3_744253101"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Wurth WE-SL3 744253101 3-line common mode choke, body 7.24x6.6 (9.2 max over terminals) x2.5 mm; land 1.27x1.78 pads, pitch 2.54, 8.13 over outer pad edges (datasheet rev 002.011 2021-11-16). https://www.we-online.com/katalog/datasheet/744253101.pdf")
+	(tags "Wurth WE-SL3 common mode choke 3-line")
+	(property "Reference" "REF**"
+		(at 0 -4.6 0)
+		(layer "F.SilkS")
+		(uuid "dc45f55e-a0d4-4e26-969e-e3aab703f28e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Wurth_WE-SL3_744253101"
+		(at 0 4.6 0)
+		(layer "F.Fab")
+		(uuid "9346141a-953e-49fc-b89e-081665b00854")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.we-online.com/katalog/datasheet/744253101.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84710eb6-3f09-42ab-a2c8-18eb12be7e0d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Wurth WE-SL3 744253101"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7fdbfd5-93a2-4ff5-bad6-74bffc9532b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.6 -3.3)
+		(end 2.6 -3.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0762a441-6383-4d6d-afb9-d06c59bd0f2e")
+	)
+	(fp_line
+		(start -2.6 3.3)
+		(end 2.6 3.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0fbea123-1bec-4fae-8f6b-77eae5a36336")
+	)
+	(fp_circle
+		(center -4.6 -3.6)
+		(end -4.4 -3.6)
+		(stroke
+			(width 0.4)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9bdff9b5-9f34-4b06-9645-7a648a5743ac")
+	)
+	(fp_line
+		(start -3.62 -3.3)
+		(end 3.62 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7666816a-d240-4b20-b5aa-7fc9c204f634")
+	)
+	(fp_line
+		(start 3.62 -3.3)
+		(end 3.62 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8d069789-d740-4655-b418-6fbd11145c29")
+	)
+	(fp_line
+		(start 3.62 3.3)
+		(end -3.62 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fa4722ff-c1fc-444d-be78-eb8b4a15e245")
+	)
+	(fp_line
+		(start -3.62 3.3)
+		(end -3.62 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "03c414cd-aecc-4572-8d36-617af60ba1d0")
+	)
+	(fp_line
+		(start -4.6 -3.55)
+		(end 4.6 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7a87af1e-bbac-4da1-b945-e22340c640af")
+	)
+	(fp_line
+		(start 4.6 -3.55)
+		(end 4.6 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "93bbab0c-b774-4297-84bc-871fe8533644")
+	)
+	(fp_line
+		(start 4.6 3.55)
+		(end -4.6 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "18fdddf8-99b3-43c7-a19f-8ab28b94d1e4")
+	)
+	(fp_line
+		(start -4.6 3.55)
+		(end -4.6 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e294f008-c93d-456a-a138-168476b2210d")
+	)
+	(pad "1" smd rect
+		(at -3.43 -2.54)
+		(size 1.27 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "323a95bb-2350-4830-8457-72aafb012157")
+	)
+	(pad "2" smd rect
+		(at -3.43 0)
+		(size 1.27 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b53bda1f-50f9-44dd-aa29-2388b45443e0")
+	)
+	(pad "3" smd rect
+		(at -3.43 2.54)
+		(size 1.27 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b3f4b0a5-b041-4ae0-9e54-427fbc8b798d")
+	)
+	(pad "4" smd rect
+		(at 3.43 2.54)
+		(size 1.27 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "467607ce-0fcb-4808-8b90-fb7b9e7c0ee7")
+	)
+	(pad "5" smd rect
+		(at 3.43 0)
+		(size 1.27 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5f29c9da-388c-4abf-b657-3606da4784af")
+	)
+	(pad "6" smd rect
+		(at 3.43 -2.54)
+		(size 1.27 1.78)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "91d70dcb-4f7e-4eaa-b5fe-51332d3cbde2")
+	)
+	(model "${KICAD_GITHUB}/3dmodels/dsp_emc/Wurth_WE-SL3_744253101_DrawingReview.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
