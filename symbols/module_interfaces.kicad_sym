@@ -1100,4 +1100,823 @@
         (number "44"
           (effects
             (font
-              (size 0.9 0.9))))))))
+              (size 0.9 0.9)))))))  (symbol "GA_Charger_Assembly_External"
+  	(pin_names (offset 0.8))
+  	(in_bom no)
+  	(on_board no)
+  	(property "Reference" "BD"
+  		(at 0 48.26 0)
+  		(effects (font (size 1.0 1.0)))
+  	)
+  	(property "Value" "GA_Charger Assembly"
+  		(at 0 45.72 0)
+  		(effects (font (size 1.0 1.0)))
+  	)
+  	(property "Footprint" ""
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "Datasheet" ""
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "Description" "Wiring-diagram black box of current GA power board, Control Base, DSP and gate modules; external contacts only. Internal B2B/DSP/gate sockets excluded. No PCB footprint; composite pin numbers identify board, connector and physical contact."
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "Manufacturer" ""
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "PartNumber" ""
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "Cost" ""
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "InterfaceRevision" "2026-10-06 / current saved native netlists"
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "InterfaceScope" "Assembly external wiring only; no internal Control/DSP/gate contacts"
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "PinNumberFormat" "PB_Jref.contact or CB_Jref.contact; contact is original connector pin"
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "SourceProject" "GA_Charger + GA_ControlBase"
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(property "FootprintStatus" "Not applicable: wiring-diagram assembly abstraction"
+  		(at 0 0 0)
+  		(effects (font (size 1.0 1.0)) (hide yes))
+  	)
+  	(symbol "GA_Charger_Assembly_External_1_1"
+  		(rectangle
+  			(start -38.1 43.18)
+  			(end 38.1 -43.18)
+  			(stroke (width 0.254) (type default))
+  			(fill (type background))
+  		)
+  		(text "POWER / AC - IMN - TX"
+  			(at 0 39.37 0)
+  			(effects (font (size 1.27 1.27)))
+  		)
+  		(text "GA ASSEMBLY / A"
+  			(at 0 -39.37 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(text "AC INPUT"
+  			(at -20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 29.21 0)
+  			(length 12.70)
+  			(name "AC_L"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J1.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 26.67 0)
+  			(length 12.70)
+  			(name "AC_N"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J9.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 24.13 0)
+  			(length 12.70)
+  			(name "PE"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J10.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "EXTERNAL COUPLED IMN"
+  			(at 20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at 50.80 29.21 180)
+  			(length 12.70)
+  			(name "IMN_H_IN"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J23.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 26.67 180)
+  			(length 12.70)
+  			(name "IMN_H_OUT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J24.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 24.13 180)
+  			(length 12.70)
+  			(name "IMN_L_IN"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J25.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 21.59 180)
+  			(length 12.70)
+  			(name "IMN_L_OUT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J26.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "TX COIL"
+  			(at 20.32 16.51 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at 50.80 12.70 180)
+  			(length 12.70)
+  			(name "TX_P"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J2.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 10.16 180)
+  			(length 12.70)
+  			(name "TX_N"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J11.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  	)
+  	(symbol "GA_Charger_Assembly_External_2_1"
+  		(rectangle
+  			(start -38.1 43.18)
+  			(end 38.1 -43.18)
+  			(stroke (width 0.254) (type default))
+  			(fill (type background))
+  		)
+  		(text "COOLING / PROBES / PFC DAC"
+  			(at 0 39.37 0)
+  			(effects (font (size 1.27 1.27)))
+  		)
+  		(text "GA ASSEMBLY / B"
+  			(at 0 -39.37 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(text "J20 / PFC NTC"
+  			(at -20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 29.21 0)
+  			(length 12.70)
+  			(name "PFC_NTC_SENSE"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J20.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 26.67 0)
+  			(length 12.70)
+  			(name "PFC_NTC_RETURN"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J20.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "J21 / INVERTER NTC"
+  			(at -20.32 21.59 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 17.78 0)
+  			(length 12.70)
+  			(name "INV_NTC_SENSE"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J21.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 15.24 0)
+  			(length 12.70)
+  			(name "INV_NTC_RETURN"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J21.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "J27 / PFC TEST DAC - 5V"
+  			(at -20.32 10.16 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 6.35 0)
+  			(length 12.70)
+  			(name "+5V_PROT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J27.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 3.81 0)
+  			(length 12.70)
+  			(name "DAC_MOSI"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J27.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 1.27 0)
+  			(length 12.70)
+  			(name "DAC_SCK"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J27.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -1.27 0)
+  			(length 12.70)
+  			(name "DAC_CS_N"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J27.4"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -3.81 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J27.5"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "J8 / 12V FAN"
+  			(at 20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at 50.80 29.21 180)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J8.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 26.67 180)
+  			(length 12.70)
+  			(name "FAN_12V_FUSED"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J8.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 24.13 180)
+  			(length 12.70)
+  			(name "FAN_TACH"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J8.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 21.59 180)
+  			(length 12.70)
+  			(name "FAN_PWM"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "PB_J8.4"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  	)
+  	(symbol "GA_Charger_Assembly_External_3_1"
+  		(rectangle
+  			(start -38.1 43.18)
+  			(end 38.1 -43.18)
+  			(stroke (width 0.254) (type default))
+  			(fill (type background))
+  		)
+  		(text "FIELD I/O / AUXILIARY PORTS"
+  			(at 0 39.37 0)
+  			(effects (font (size 1.27 1.27)))
+  		)
+  		(text "GA ASSEMBLY / C"
+  			(at 0 -39.37 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(text "CB J1106 / DI 12-30V"
+  			(at -20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 29.21 0)
+  			(length 12.70)
+  			(name "DI1_PLUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 26.67 0)
+  			(length 12.70)
+  			(name "DI1_MINUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 24.13 0)
+  			(length 12.70)
+  			(name "DI2_PLUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 21.59 0)
+  			(length 12.70)
+  			(name "DI2_MINUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.4"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 19.05 0)
+  			(length 12.70)
+  			(name "DI3_PLUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.5"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 16.51 0)
+  			(length 12.70)
+  			(name "DI3_MINUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.6"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 13.97 0)
+  			(length 12.70)
+  			(name "DI4_PLUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.7"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 11.43 0)
+  			(length 12.70)
+  			(name "DI4_MINUS"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1106.8"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J503 / OPTIONAL 5V IN"
+  			(at -20.32 6.35 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 2.54 0)
+  			(length 12.70)
+  			(name "+5V_RAW"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J503.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 0.00 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J503.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J302 / DAC VIO POWER"
+  			(at -20.32 -5.08 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 -8.89 0)
+  			(length 12.70)
+  			(name "DAC_3V3_EXT_IN"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J302.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -11.43 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J302.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -13.97 0)
+  			(length 12.70)
+  			(name "+3V3_SPI_IO"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J302.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -16.51 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J302.4"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J1107 / DO FIELD"
+  			(at 20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at 50.80 29.21 180)
+  			(length 12.70)
+  			(name "+FIELD_12_30V"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1107.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 26.67 180)
+  			(length 12.70)
+  			(name "GND_FIELD"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1107.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 24.13 180)
+  			(length 12.70)
+  			(name "DO1_OUT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1107.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 21.59 180)
+  			(length 12.70)
+  			(name "DO2_OUT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1107.4"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 19.05 180)
+  			(length 12.70)
+  			(name "DO3_OUT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1107.5"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 16.51 180)
+  			(length 12.70)
+  			(name "DO4_OUT"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1107.6"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  	)
+  	(symbol "GA_Charger_Assembly_External_4_1"
+  		(rectangle
+  			(start -38.1 43.18)
+  			(end 38.1 -43.18)
+  			(stroke (width 0.254) (type default))
+  			(fill (type background))
+  		)
+  		(text "COMMUNICATION / 3.3V LOGIC"
+  			(at 0 39.37 0)
+  			(effects (font (size 1.27 1.27)))
+  		)
+  		(text "GA ASSEMBLY / D"
+  			(at 0 -39.37 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(text "CB J1101 / CAN1"
+  			(at -20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 29.21 0)
+  			(length 12.70)
+  			(name "CAN1_H"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1101.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 26.67 0)
+  			(length 12.70)
+  			(name "CAN1_L"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1101.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 24.13 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1101.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J1102 / CAN2"
+  			(at -20.32 19.05 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 15.24 0)
+  			(length 12.70)
+  			(name "CAN2_H"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1102.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 12.70 0)
+  			(length 12.70)
+  			(name "CAN2_L"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1102.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 10.16 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1102.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J1103 / SCI1 3V3"
+  			(at -20.32 5.08 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 1.27 0)
+  			(length 12.70)
+  			(name "SCI1_TX"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1103.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -1.27 0)
+  			(length 12.70)
+  			(name "SCI1_RX"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1103.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -3.81 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1103.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J1104 / SCI2 3V3"
+  			(at -20.32 -8.89 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 -12.70 0)
+  			(length 12.70)
+  			(name "SCI2_TX"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1104.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -15.24 0)
+  			(length 12.70)
+  			(name "SCI2_RX"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1104.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -17.78 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1104.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J1105 / SCI3 3V3"
+  			(at -20.32 -22.86 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at -50.80 -26.67 0)
+  			(length 12.70)
+  			(name "SCI3_TX"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1105.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -29.21 0)
+  			(length 12.70)
+  			(name "SCI3_RX"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1105.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at -50.80 -31.75 0)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1105.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(text "CB J1109 / SPI DAC - 3V3"
+  			(at 20.32 33.02 0)
+  			(effects (font (size 1.0 1.0)))
+  		)
+  		(pin passive line
+  			(at 50.80 29.21 180)
+  			(length 12.70)
+  			(name "+3V3_SPI_IO"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1109.1"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 26.67 180)
+  			(length 12.70)
+  			(name "LOGIC_GND"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1109.2"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 24.13 180)
+  			(length 12.70)
+  			(name "DAC_MOSI"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1109.3"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 21.59 180)
+  			(length 12.70)
+  			(name "DAC_MISO"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1109.4"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 19.05 180)
+  			(length 12.70)
+  			(name "DAC_SCK"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1109.5"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  		(pin passive line
+  			(at 50.80 16.51 180)
+  			(length 12.70)
+  			(name "DAC_CS_N"
+  				(effects (font (size 1.0 1.0)))
+  			)
+  			(number "CB_J1109.6"
+  				(effects (font (size 0.9 0.9)))
+  			)
+  		)
+  	)
+  )
+)
