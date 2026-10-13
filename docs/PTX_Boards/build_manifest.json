@@ -1,0 +1,59 @@
+{
+  "new_symbols": [
+    "PTX_PFC_Board",
+    "PTX_Inverter_Board"
+  ],
+  "existing_symbols": [
+    "DRV_Board",
+    "DSP_Board",
+    "DSP_F28P550_40x30_Header_J1",
+    "DSP_F28P550_40x30_Header_J2",
+    "DSP_F28P550_40x30_Module",
+    "GAPowerBoard",
+    "VAControlBoard",
+    "VAPowerBoard",
+    "ptx.fodbd",
+    "ptx.fodbd_2",
+    "ptx.fodsensor",
+    "ptx.irsensor",
+    "ptx_powerbd",
+    "wpt_coil"
+  ],
+  "pin_count": 71,
+  "counts": {
+    "pfc": 27,
+    "inverter": 44
+  },
+  "units": {
+    "pfc": 2,
+    "inverter": 4
+  },
+  "library_sha256": "00da212dfd26d1aea3865e30d646ef6152790207402796639c265f20bda144a7",
+  "source_revisions": {
+    "pfc": "Split-R8-Standard-Optocoupler",
+    "inverter": "Split-R12-Gate-Socket-Groups"
+  },
+  "unknown_fields": [
+    "PartNumber",
+    "Cost",
+    "Datasheet"
+  ],
+  "intentional_blank_fields": [
+    "Footprint: schematic-only whole-board assembly"
+  ],
+  "pin_number_rule": "<original connector reference>_<physical contact>",
+  "pin_type_rule": "Passive board contacts; NC contacts no_connect. Functional direction is not enforced by this wiring-level abstraction.",
+  "candidate_only_local_table": true,
+  "production_uses_existing_shared_WPO_Board_table": true,
+  "saved_Edge_Cuts_mm": {
+    "pfc": [
+      350.0,
+      170.0
+    ],
+    "inverter": [
+      200.0,
+      130.0
+    ]
+  },
+  "dimension_note": "PFC actual saved Edge.Cuts 350x170; historical Dwgs.User text says350x130. No source PCB edits."
+}

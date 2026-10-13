@@ -1,0 +1,9 @@
+{
+  "published": true,
+  "shared_library": "D:\\huni\\data\\github\\Kicad\\symbols\\WPO_Board.kicad_sym",
+  "published_sha256": "00da212dfd26d1aea3865e30d646ef6152790207402796639c265f20bda144a7",
+  "before_sha256": "9245e4c852ed12766bf6925b43bdca79221af4b9cbea1e6571f9ffa8f8424e48",
+  "corporate_evidence": "D:\\huni\\sw\\antigravity\\kicad\\design\\WPO_Board_ptx_20261006",
+  "production_registration": "Existing global WPO_Board -> ${KICAD_GITHUB}/symbols/WPO_Board.kicad_sym; no table edits",
+  "source_project_CAD_unchanged": true
+}

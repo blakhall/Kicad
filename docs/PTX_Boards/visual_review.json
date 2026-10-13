@@ -1,0 +1,22 @@
+{
+  "pass": true,
+  "reviewed_native_SVG_renders": [
+    "PFC_symbols.png",
+    "Inverter_symbols.png",
+    "symbols.png"
+  ],
+  "checks": [
+    "all six units readable",
+    "Reference and Value visible",
+    "connector/contact numbers and signal names readable",
+    "separate repeated GND contacts shown",
+    "floating gate Kelvin returns distinguished",
+    "power/control/gate units clearly separated",
+    "actual saved outline dimensions shown"
+  ],
+  "sha256": {
+    "PFC_symbols.png": "18a9453ebd413148435047b4e2779800fd5437a0d240d50f03f5f5b7db030c92",
+    "Inverter_symbols.png": "dbb2fb05f225ce785b37fcf0d5154dbe3b86b269d40204208fc1524612f27e41",
+    "symbols.png": "c1f23f695ba76c5ba18639b266e828f08e0a82d278759682bf68d5cc8266c294"
+  }
+}

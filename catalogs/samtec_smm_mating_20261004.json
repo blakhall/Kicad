@@ -1,0 +1,217 @@
+{
+  "parts": [
+    {
+      "symbol": "connectors:Conn_01x02",
+      "Footprint": "connectors:SMM-102-01-L-S",
+      "Value": "SMM-102-01-L-S",
+      "Manufacturer": "Samtec",
+      "PartNumber": "SMM-102-01-L-S",
+      "Cost": null,
+      "Datasheet": "https://suddendocs.samtec.com/prints/smm-1xx-xx-xx-s-xx-xx-x-xx-mkt.pdf",
+      "Description": "2-pin 2mm single-row SMM low-profile mating socket; THT, no optional locking clips or polarization",
+      "pin_count": 2,
+      "mount_style": "THT",
+      "height_mm": 3.556
+    },
+    {
+      "symbol": "connectors:Conn_01x02",
+      "Footprint": "connectors:SMM-102-02-L-S",
+      "Value": "SMM-102-02-L-S",
+      "Manufacturer": "Samtec",
+      "PartNumber": "SMM-102-02-L-S",
+      "Cost": null,
+      "Datasheet": "https://suddendocs.samtec.com/prints/smm-1xx-xx-xx-s-xx-xx-x-xx-mkt.pdf",
+      "Description": "2-pin 2mm single-row SMM low-profile mating socket; SMD, no optional locking clips or polarization",
+      "pin_count": 2,
+      "mount_style": "SMD",
+      "height_mm": 3.683
+    },
+    {
+      "symbol": "connectors:Conn_01x04",
+      "Footprint": "connectors:SMM-104-01-L-S",
+      "Value": "SMM-104-01-L-S",
+      "Manufacturer": "Samtec",
+      "PartNumber": "SMM-104-01-L-S",
+      "Cost": null,
+      "Datasheet": "https://suddendocs.samtec.com/prints/smm-1xx-xx-xx-s-xx-xx-x-xx-mkt.pdf",
+      "Description": "4-pin 2mm single-row SMM low-profile mating socket; THT, no optional locking clips or polarization",
+      "pin_count": 4,
+      "mount_style": "THT",
+      "height_mm": 3.556
+    },
+    {
+      "symbol": "connectors:Conn_01x04",
+      "Footprint": "connectors:SMM-104-02-L-S",
+      "Value": "SMM-104-02-L-S",
+      "Manufacturer": "Samtec",
+      "PartNumber": "SMM-104-02-L-S",
+      "Cost": null,
+      "Datasheet": "https://suddendocs.samtec.com/prints/smm-1xx-xx-xx-s-xx-xx-x-xx-mkt.pdf",
+      "Description": "4-pin 2mm single-row SMM low-profile mating socket; SMD, no optional locking clips or polarization",
+      "pin_count": 4,
+      "mount_style": "SMD",
+      "height_mm": 3.683
+    },
+    {
+      "symbol": "connectors:Conn_01x06",
+      "Footprint": "connectors:SMM-106-01-L-S",
+      "Value": "SMM-106-01-L-S",
+      "Manufacturer": "Samtec",
+      "PartNumber": "SMM-106-01-L-S",
+      "Cost": null,
+      "Datasheet": "https://suddendocs.samtec.com/prints/smm-1xx-xx-xx-s-xx-xx-x-xx-mkt.pdf",
+      "Description": "6-pin 2mm single-row SMM low-profile mating socket; THT, no optional locking clips or polarization",
+      "pin_count": 6,
+      "mount_style": "THT",
+      "height_mm": 3.556
+    },
+    {
+      "symbol": "connectors:Conn_01x06",
+      "Footprint": "connectors:SMM-106-02-L-S",
+      "Value": "SMM-106-02-L-S",
+      "Manufacturer": "Samtec",
+      "PartNumber": "SMM-106-02-L-S",
+      "Cost": null,
+      "Datasheet": "https://suddendocs.samtec.com/prints/smm-1xx-xx-xx-s-xx-xx-x-xx-mkt.pdf",
+      "Description": "6-pin 2mm single-row SMM low-profile mating socket; SMD, no optional locking clips or polarization",
+      "pin_count": 6,
+      "mount_style": "SMD",
+      "height_mm": 3.683
+    }
+  ],
+  "module_variants": {
+    "THT": {
+      "symbol": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6",
+      "Footprint": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6_THT",
+      "Manufacturer": "",
+      "PartNumber": "",
+      "Cost": null,
+      "items": [
+        {
+          "Reference": "J1",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-01-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J2",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-01-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J3",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-106-01-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "GD1",
+          "Manufacturer": "",
+          "PartNumber": "",
+          "Value": "GateDriver_UCC21551_50x30_TMM_2_2_6",
+          "quantity": 1
+        }
+      ],
+      "assembly_purchase_part": false
+    },
+    "SMD": {
+      "symbol": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6",
+      "Footprint": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6_SMD",
+      "Manufacturer": "",
+      "PartNumber": "",
+      "Cost": null,
+      "items": [
+        {
+          "Reference": "J1",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-02-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J2",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-02-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J3",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-106-02-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "GD1",
+          "Manufacturer": "",
+          "PartNumber": "",
+          "Value": "GateDriver_UCC21551_50x30_TMM_2_2_6",
+          "quantity": 1
+        }
+      ],
+      "assembly_purchase_part": false
+    }
+  },
+  "notes": "Values belong to schematic instances. Catalog registration is not procurement approval; assembly parent requires expanded BOM.",
+  "socket_only_variants": {
+    "THT": {
+      "symbol": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6",
+      "Footprint": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6_SocketsOnly_THT",
+      "Manufacturer": "",
+      "PartNumber": "",
+      "Cost": null,
+      "items": [
+        {
+          "Reference": "J1",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-01-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J2",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-01-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J3",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-106-01-L-S",
+          "quantity": 1
+        }
+      ],
+      "assembly_purchase_part": false,
+      "gate_board_included": false,
+      "Description": "Three-socket host mating set without gate-board assembly model"
+    },
+    "SMD": {
+      "symbol": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6",
+      "Footprint": "connectors:GateDriver_UCC21551_50x30_TMM_2_2_6_SocketsOnly_SMD",
+      "Manufacturer": "",
+      "PartNumber": "",
+      "Cost": null,
+      "items": [
+        {
+          "Reference": "J1",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-02-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J2",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-102-02-L-S",
+          "quantity": 1
+        },
+        {
+          "Reference": "J3",
+          "Manufacturer": "Samtec",
+          "PartNumber": "SMM-106-02-L-S",
+          "quantity": 1
+        }
+      ],
+      "assembly_purchase_part": false,
+      "gate_board_included": false,
+      "Description": "Three-socket host mating set without gate-board assembly model"
+    }
+  }
+}

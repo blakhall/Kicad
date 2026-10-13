@@ -1,0 +1,52 @@
+{
+  "status": "failed_existing_legacy_links_only",
+  "new_symbol_failures": 0,
+  "repository": "D:\\huni\\data\\github\\Kicad",
+  "category": "WPO_Board",
+  "file_errors": [],
+  "summary": {
+    "file_error_count": 0,
+    "symbol_compliance_rate": "100.0% (16/16)",
+    "footprint_3d_coverage": "100.0% (1/1)",
+    "broken_footprint_count": 5,
+    "broken_3d_model_count": 0
+  },
+  "symbol_details": {
+    "total_symbols": 16,
+    "compliant_symbols": 16,
+    "symbols_missing_fields": [],
+    "broken_footprint_links": [
+      {
+        "symbol": "WPO_Board:DRV_Board",
+        "referenced_footprint": "-",
+        "expected_path": "D:\\huni\\data\\github\\Kicad\\footprints\\WPO_Board.pretty\\-.kicad_mod"
+      },
+      {
+        "symbol": "WPO_Board:DSP_Board",
+        "referenced_footprint": "-",
+        "expected_path": "D:\\huni\\data\\github\\Kicad\\footprints\\WPO_Board.pretty\\-.kicad_mod"
+      },
+      {
+        "symbol": "WPO_Board:GAPowerBoard",
+        "referenced_footprint": "-",
+        "expected_path": "D:\\huni\\data\\github\\Kicad\\footprints\\WPO_Board.pretty\\-.kicad_mod"
+      },
+      {
+        "symbol": "WPO_Board:VAControlBoard",
+        "referenced_footprint": "-",
+        "expected_path": "D:\\huni\\data\\github\\Kicad\\footprints\\WPO_Board.pretty\\-.kicad_mod"
+      },
+      {
+        "symbol": "WPO_Board:VAPowerBoard",
+        "referenced_footprint": "-",
+        "expected_path": "D:\\huni\\data\\github\\Kicad\\footprints\\WPO_Board.pretty\\-.kicad_mod"
+      }
+    ]
+  },
+  "footprint_details": {
+    "total_footprints": 1,
+    "with_3d_model": 1,
+    "broken_3d_links": [],
+    "non_compliant_paths": []
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "status": "GEOMETRY_AND_NATIVE_VISUAL_QA_PASSED",
+  "parts": [
+    {
+      "part_number": "61304021121",
+      "name": "Wurth_61304021121_2x20_P2.54mm_THT",
+      "classification": "MANUFACTURER_STEP_PREALIGNED_NO_NEW_BODY",
+      "source_url": "https://www.we-online.com/components/products/media/47446",
+      "source_sha256": "35b53ee6c078074b21513ffb6931da26a48fe6cefdbe2790c8a65d2d46ae073d",
+      "registered_model_sha256": "d754a2f8f66f38f3ece99d0f57d1ea10e2ac1847144145587683665fabdd7e48",
+      "footprint_sha256": "aa40ae92ce6d38589769d0131c1690f2587c553c9da3e473936cbd24d95180a4",
+      "solids": 41,
+      "all_solids_valid": true,
+      "lead_centres_checked": 40,
+      "bounds": [
+        -1.27,
+        -49.53,
+        -3.0,
+        3.81,
+        1.27,
+        8.54
+      ],
+      "transform_matrix": [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -24.13
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          1.27
+        ]
+      ],
+      "body_height_mm": 2.54,
+      "lead_length_mm": 3.0,
+      "standard_candidate": "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical",
+      "standard_comparison": "Pitch and land centres compatible; recommended drill updated. Body, 6mm post, 3mm tail match nominal standard geometry; actual manufacturer model adopted."
+    },
+    {
+      "part_number": "61304021821",
+      "name": "Wurth_61304021821_2x20_P2.54mm_THT",
+      "classification": "MANUFACTURER_STEP_PREALIGNED_NO_NEW_BODY",
+      "source_url": "https://www.we-online.com/components/products/download/61304021821%20%28rev1%29.stp",
+      "source_sha256": "63b6bf03e3d659ea2c4854fd4bcde5ef20ad7c058ffb36de910224b88c8e29e3",
+      "registered_model_sha256": "e880a7979df833f4b95286e39d50d250942bedec1bfc0fa8928d3da4d449a73c",
+      "footprint_sha256": "a0902c08e4c19fa570d2a788000d4bf45b42721161692b4a3e6b24103c5facf3",
+      "solids": 41,
+      "all_solids_valid": true,
+      "lead_centres_checked": 40,
+      "bounds": [
+        -3.81,
+        -49.78,
+        -3.1,
+        1.27,
+        1.52,
+        8.5
+      ],
+      "transform_matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          -1.27
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -24.13
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          4.25
+        ]
+      ],
+      "body_height_mm": 8.5,
+      "lead_length_mm": 3.1,
+      "standard_candidate": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+      "standard_comparison": "Pitch and land centres compatible; recommended drill updated. Generic socket body shorter by 0.50mm; actual manufacturer model adopted."
+    }
+  ],
+  "company_search": "Expanded common library filenames/pitch/2x20/40pin/SSW/TSW/WR-PHD/actual MPN; no suitable existing exact connector asset.",
+  "manufacturer_footprint_zip": "Public ZIP download ended prematurely; not used. Footprints adapted from standard with official drawing drill/body corrections.",
+  "stack_height_review_mm": 12,
+  "fully_housing_seated_nominal_mm": 11.04,
+  "nominal_insertion_at_12_mm": 5.04,
+  "socket_cavity_depth_mm": 6.11,
+  "socket_contact_start_depth_mm": 2.25,
+  "mechanical_height_status": "12mm is assembly review assumption; 5.04mm insertion and 2.79mm nominal contact-region overlap are geometric inference, not manufacturer mating qualification.",
+  "native_visual_qa": {
+    "top": "connector_top_final.png",
+    "angled": "connector_angled_final.png",
+    "bottom": "connector_bottom_final.png",
+    "reviewed": true,
+    "checks": [
+      "All 40 leads align with numbered land centres",
+      "Bodies sit at PCB top surface",
+      "THT tails pass through board",
+      "Female entry faces upward",
+      "Original female curved contact B-reps preserved in rigid parent STEP assembly"
+    ]
+  }
+}

@@ -1,0 +1,1540 @@
+{
+  "pfc": {
+    "sheets": 8,
+    "symbol_instances": 134,
+    "compiled_components": 126,
+    "required_field_errors": [],
+    "pin_pad_net_errors": [],
+    "documented_existing_unrouted_extra_pads": [],
+    "existing_unknown_fields": [
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9001",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "#FLG9003",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "#FLG9001",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9014",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9011",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9013",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "#FLG9002",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9012",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "C1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R57",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R68",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "L1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "C73",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "L2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R69",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "C74",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "C4",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "K1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "D1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "C2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R58",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "J2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R65",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R67",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "Q5",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "F1",
+        "fields": [
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "RV2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "#FLG01",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "R66",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "C3",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "H1",
+        "fields": [
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "emi_filter.kicad_sch",
+        "ref": "J1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C611",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C609",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "D601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "U601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "#FLG601",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "PS601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C608",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "L610",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "L601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "#FLG602",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C614",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "F601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C613",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "#FLG0610",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R604",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R607",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "#FLG0611",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R603",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R605",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C612",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R606",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "RV601",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "F610",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "R602",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "main12_acdc.kicad_sch",
+        "ref": "C610",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "PFC.kicad_sch",
+        "ref": "C7",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "PFC.kicad_sch",
+        "ref": "L3",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "PFC.kicad_sch",
+        "ref": "C9",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "PFC.kicad_sch",
+        "ref": "U2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "PFC.kicad_sch",
+        "ref": "C8",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "PFC.kicad_sch",
+        "ref": "U1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "pfc_enable.kicad_sch",
+        "ref": "C81",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "pfc_enable.kicad_sch",
+        "ref": "R71",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "pfc_enable.kicad_sch",
+        "ref": "Q6",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "pfc_enable.kicad_sch",
+        "ref": "R70",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "pfc_enable.kicad_sch",
+        "ref": "R72",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "pfc_enable.kicad_sch",
+        "ref": "U11",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "U2702",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2702",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2705",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2770",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2710",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "U2701",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2701",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "PS2701",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2701",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2773",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2722",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2706",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2713",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2721",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2720",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2730",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2721",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "U2703",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2722",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "U2705",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "U2704",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2703",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2705",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2710",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2703",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2730",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2723",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2711",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2702",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2723",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2772",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2712",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2711",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2704",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2720",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2712",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "R2771",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_isolation.kicad_sch",
+        "ref": "C2704",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "C2743",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "C2750",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2730",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "C2751",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2720",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2752",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2751",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2741",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2712",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2743",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2722",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2740",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2753",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2710",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "C2742",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2723",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2750",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "C2740",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2711",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2731",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2742",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2721",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "R2760",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "C2741",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "poc_pfc_optical_status.kicad_sch",
+        "ref": "U2713",
+        "fields": [
+          "Cost"
+        ]
+      }
+    ],
+    "source_CAD_read_only": true
+  },
+  "inverter": {
+    "sheets": 5,
+    "symbol_instances": 66,
+    "compiled_components": 69,
+    "required_field_errors": [],
+    "pin_pad_net_errors": [],
+    "documented_existing_unrouted_extra_pads": [
+      {
+        "ref": "L5",
+        "pads": [
+          "3",
+          "4"
+        ],
+        "source_metadata": "P919.C land corrected: inner gap15.9mm, row centres18.1mm; pads3/4 unrouted; 3D unlinked pending qualification.",
+        "electrically_unconnected": true,
+        "not_a_new_symbol_or_wiring_change": true
+      },
+      {
+        "ref": "L6",
+        "pads": [
+          "3",
+          "4"
+        ],
+        "source_metadata": "P919.C land corrected: inner gap15.9mm, row centres18.1mm; pads3/4 unrouted; 3D unlinked pending qualification.",
+        "electrically_unconnected": true,
+        "not_a_new_symbol_or_wiring_change": true
+      }
+    ],
+    "existing_unknown_fields": [
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9011",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "#FLG9001",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9001",
+        "fields": [
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "J9012",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "board_interfaces.kicad_sch",
+        "ref": "#FLG9002",
+        "fields": [
+          "Footprint",
+          "Datasheet",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "TP3",
+        "fields": [
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "D14",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "TP6",
+        "fields": [
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "R63",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "TP1",
+        "fields": [
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "D15",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "TP4",
+        "fields": [
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "TP5",
+        "fields": [
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "U9",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "U10",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "D13",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "C80",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "R64",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "TP2",
+        "fields": [
+          "Datasheet",
+          "Description",
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "D12",
+        "fields": [
+          "Description",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "current_output.kicad_sch",
+        "ref": "C79",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "external_gate_interface.kicad_sch",
+        "ref": "C14001",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "external_gate_interface.kicad_sch",
+        "ref": "U14001",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "external_gate_interface.kicad_sch",
+        "ref": "J14001",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "external_gate_interface.kicad_sch",
+        "ref": "J14002",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "external_gate_interface.kicad_sch",
+        "ref": "J14003",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R62",
+        "fields": [
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C901",
+        "fields": [
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R4",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C19",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R61",
+        "fields": [
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "Q1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R59",
+        "fields": [
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "Q4",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "J8",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C76",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "D2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R1",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C15",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R60",
+        "fields": [
+          "Manufacturer",
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C13",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R3",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C12",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "Q3",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "L4",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C81",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "R2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C16",
+        "fields": [
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C18",
+        "fields": [
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "J7",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C17",
+        "fields": [
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C77",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "D3",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C10",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C902",
+        "fields": [
+          "PartNumber",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "Q2",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C75",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C78",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C14",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "L6",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C83",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "L901",
+        "fields": [
+          "Datasheet",
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "L5",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C84",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C11",
+        "fields": [
+          "Cost"
+        ]
+      },
+      {
+        "sheet": "inv_power.kicad_sch",
+        "ref": "C82",
+        "fields": [
+          "Cost"
+        ]
+      }
+    ],
+    "source_CAD_read_only": true
+  }
+}

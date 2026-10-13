@@ -1,0 +1,1209 @@
+[
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "J1",
+    "contact": "1",
+    "symbol_pin": "J1_1",
+    "signal": "AC_L",
+    "source_net": "Net-(J1-Pin_1)",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      -33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "J2",
+    "contact": "1",
+    "symbol_pin": "J2_1",
+    "signal": "AC_N",
+    "source_net": "/AC_INPUT/EMI_N_IN",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      -33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "H1",
+    "contact": "1",
+    "symbol_pin": "H1_1",
+    "signal": "PE_FG",
+    "source_net": "PE_FG",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "MountingHole:MountingHole_4.3mm_M4_Pad",
+    "pin_at_mm": [
+      -33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "J9011",
+    "contact": "1",
+    "symbol_pin": "J9011_1",
+    "signal": "HVDC_P",
+    "source_net": "HVDC_P",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "J9012",
+    "contact": "1",
+    "symbol_pin": "J9012_1",
+    "signal": "HVDC_N",
+    "source_net": "HVDC_N",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "J9013",
+    "contact": "1",
+    "symbol_pin": "J9013_1",
+    "signal": "HVDC_P",
+    "source_net": "HVDC_P",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 1,
+    "connector": "J9014",
+    "contact": "1",
+    "symbol_pin": "J9014_1",
+    "signal": "HVDC_N",
+    "source_net": "HVDC_N",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      33.02,
+      -7.62
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "1",
+    "symbol_pin": "J9001_1",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      12.7
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "2",
+    "symbol_pin": "J9001_2",
+    "signal": "MAIN12V_POC",
+    "source_net": "MAIN12V_POC",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      12.7
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "3",
+    "symbol_pin": "J9001_3",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "4",
+    "symbol_pin": "J9001_4",
+    "signal": "MAIN12V_POC",
+    "source_net": "MAIN12V_POC",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "5",
+    "symbol_pin": "J9001_5",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "6",
+    "symbol_pin": "J9001_6",
+    "signal": "PFC_IF_5V",
+    "source_net": "PFC_IF_5V",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "7",
+    "symbol_pin": "J9001_7",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "8",
+    "symbol_pin": "J9001_8",
+    "signal": "CTRL_3V3",
+    "source_net": "CTRL_3V3",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "9",
+    "symbol_pin": "J9001_9",
+    "signal": "PFC_IF_SCL",
+    "source_net": "PFC_IF_SCL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "10",
+    "symbol_pin": "J9001_10",
+    "signal": "PFC_IF_SDA",
+    "source_net": "PFC_IF_SDA",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "11",
+    "symbol_pin": "J9001_11",
+    "signal": "PFC_RUN_CMD",
+    "source_net": "PFC_RUN_CMD",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      0.0
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "12",
+    "symbol_pin": "J9001_12",
+    "signal": "INRUSH_BYPASS_EN",
+    "source_net": "INRUSH_BYPASS_EN",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      0.0
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "13",
+    "symbol_pin": "J9001_13",
+    "signal": "PFC1_LDEN_OK",
+    "source_net": "PFC1_LDEN_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      -2.54
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "14",
+    "symbol_pin": "J9001_14",
+    "signal": "PFC1_PFW_OK",
+    "source_net": "PFC1_PFW_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      -2.54
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "15",
+    "symbol_pin": "J9001_15",
+    "signal": "PFC2_LDEN_OK",
+    "source_net": "PFC2_LDEN_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "16",
+    "symbol_pin": "J9001_16",
+    "signal": "PFC2_PFW_OK",
+    "source_net": "PFC2_PFW_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "17",
+    "symbol_pin": "J9001_17",
+    "signal": "PFC_HW_READY",
+    "source_net": "PFC_HW_READY",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      -7.62
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "18",
+    "symbol_pin": "J9001_18",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      -7.62
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "19",
+    "symbol_pin": "J9001_19",
+    "signal": "NC",
+    "source_net": "unconnected-(J9001-Pin_19-Pad19)",
+    "electrical_type": "no_connect",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      -33.02,
+      -10.16
+    ]
+  },
+  {
+    "board": "pfc",
+    "symbol": "PTX_PFC_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "20",
+    "symbol_pin": "J9001_20",
+    "signal": "NC",
+    "source_net": "unconnected-(J9001-Pin_20-Pad20)",
+    "electrical_type": "no_connect",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:Samtec_FTS-110-03-L-DV",
+    "pin_at_mm": [
+      33.02,
+      -10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 1,
+    "connector": "J9011",
+    "contact": "1",
+    "symbol_pin": "J9011_1",
+    "signal": "HVDC_P",
+    "source_net": "HVDC_P",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      -33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 1,
+    "connector": "J9012",
+    "contact": "1",
+    "symbol_pin": "J9012_1",
+    "signal": "HVDC_N",
+    "source_net": "HVDC_N",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      -33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 1,
+    "connector": "J7",
+    "contact": "1",
+    "symbol_pin": "J7_1",
+    "signal": "WPT_OUT_A",
+    "source_net": "Net-(J7-Pin_1)",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 1,
+    "connector": "J8",
+    "contact": "1",
+    "symbol_pin": "J8_1",
+    "signal": "WPT_OUT_B",
+    "source_net": "Net-(J8-Pin_1)",
+    "electrical_type": "passive",
+    "copper_pad_copies": 4,
+    "source_footprint": "common:Terminal_Screw_Keystone_8174_10-32",
+    "pin_at_mm": [
+      33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "1",
+    "symbol_pin": "J9001_1",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      12.7
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "2",
+    "symbol_pin": "J9001_2",
+    "signal": "PWM_AH",
+    "source_net": "PWM_AH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      12.7
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "3",
+    "symbol_pin": "J9001_3",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "4",
+    "symbol_pin": "J9001_4",
+    "signal": "PWM_AL",
+    "source_net": "PWM_AL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "5",
+    "symbol_pin": "J9001_5",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "6",
+    "symbol_pin": "J9001_6",
+    "signal": "PWM_BH",
+    "source_net": "PWM_BH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "7",
+    "symbol_pin": "J9001_7",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "8",
+    "symbol_pin": "J9001_8",
+    "signal": "PWM_BL",
+    "source_net": "PWM_BL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "9",
+    "symbol_pin": "J9001_9",
+    "signal": "GATE_A_PG_OK",
+    "source_net": "GATE_A_PG_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "10",
+    "symbol_pin": "J9001_10",
+    "signal": "GATE_B_PG_OK",
+    "source_net": "GATE_B_PG_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "11",
+    "symbol_pin": "J9001_11",
+    "signal": "DSP_PWM5_H",
+    "source_net": "DSP_PWM5_H",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      0.0
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "12",
+    "symbol_pin": "J9001_12",
+    "signal": "DSP_3V3_PWM",
+    "source_net": "DSP_3V3_PWM",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      0.0
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "13",
+    "symbol_pin": "J9001_13",
+    "signal": "INV_I_RAW",
+    "source_net": "INV_I_RAW",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      -2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "14",
+    "symbol_pin": "J9001_14",
+    "signal": "PORT_INV_I_RTN",
+    "source_net": "PORT_INV_I_RTN",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      -2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "15",
+    "symbol_pin": "J9001_15",
+    "signal": "IMN_I_RAW",
+    "source_net": "IMN_I_RAW",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "16",
+    "symbol_pin": "J9001_16",
+    "signal": "PORT_IMN_I_RTN",
+    "source_net": "PORT_IMN_I_RTN",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "17",
+    "symbol_pin": "J9001_17",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      -7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "18",
+    "symbol_pin": "J9001_18",
+    "signal": "+12V_GATE_REG",
+    "source_net": "+12V_GATE_REG",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      -7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "19",
+    "symbol_pin": "J9001_19",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      -33.02,
+      -10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 2,
+    "connector": "J9001",
+    "contact": "20",
+    "symbol_pin": "J9001_20",
+    "signal": "+12V_GATE_REG",
+    "source_net": "+12V_GATE_REG",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical",
+    "pin_at_mm": [
+      33.02,
+      -10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14001",
+    "contact": "1",
+    "symbol_pin": "J14001_1",
+    "signal": "+12V_GATE_REG",
+    "source_net": "+12V_GATE_REG",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14001",
+    "contact": "2",
+    "symbol_pin": "J14001_2",
+    "signal": "PWM_AH",
+    "source_net": "PWM_AH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14001",
+    "contact": "3",
+    "symbol_pin": "J14001_3",
+    "signal": "PWM_AL",
+    "source_net": "PWM_AL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14001",
+    "contact": "4",
+    "symbol_pin": "J14001_4",
+    "signal": "GATE_A_PG_OK",
+    "source_net": "GATE_A_PG_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14001",
+    "contact": "5",
+    "symbol_pin": "J14001_5",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      0.0
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14001",
+    "contact": "6",
+    "symbol_pin": "J14001_6",
+    "signal": "BIAS_EN_A",
+    "source_net": "/INV_POWER_CH1/GATE_A/BIAS_EN",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      -2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14002",
+    "contact": "1",
+    "symbol_pin": "J14002_1",
+    "signal": "GATE_AH",
+    "source_net": "/INV_POWER_CH1/GATE_AH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14002",
+    "contact": "2",
+    "symbol_pin": "J14002_2",
+    "signal": "KS_AH",
+    "source_net": "/INV_POWER_CH1/KS_AH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14003",
+    "contact": "1",
+    "symbol_pin": "J14003_1",
+    "signal": "GATE_AL",
+    "source_net": "/INV_POWER_CH1/GATE_AL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 3,
+    "connector": "J14003",
+    "contact": "2",
+    "symbol_pin": "J14003_2",
+    "signal": "KS_AL",
+    "source_net": "/INV_POWER_CH1/KS_AL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      -7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14011",
+    "contact": "1",
+    "symbol_pin": "J14011_1",
+    "signal": "+12V_GATE_REG",
+    "source_net": "+12V_GATE_REG",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14011",
+    "contact": "2",
+    "symbol_pin": "J14011_2",
+    "signal": "PWM_BH",
+    "source_net": "PWM_BH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14011",
+    "contact": "3",
+    "symbol_pin": "J14011_3",
+    "signal": "PWM_BL",
+    "source_net": "PWM_BL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14011",
+    "contact": "4",
+    "symbol_pin": "J14011_4",
+    "signal": "GATE_B_PG_OK",
+    "source_net": "GATE_B_PG_OK",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14011",
+    "contact": "5",
+    "symbol_pin": "J14011_5",
+    "signal": "CTRL_GND",
+    "source_net": "CTRL_GND",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      0.0
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14011",
+    "contact": "6",
+    "symbol_pin": "J14011_6",
+    "signal": "BIAS_EN_B",
+    "source_net": "/INV_POWER_CH1/GATE_B/BIAS_EN",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-106-01-L-S",
+    "pin_at_mm": [
+      33.02,
+      -2.54
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14012",
+    "contact": "1",
+    "symbol_pin": "J14012_1",
+    "signal": "GATE_BH",
+    "source_net": "/INV_POWER_CH1/GATE_BH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      10.16
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14012",
+    "contact": "2",
+    "symbol_pin": "J14012_2",
+    "signal": "KS_BH",
+    "source_net": "/INV_POWER_CH1/KS_BH",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      7.62
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14013",
+    "contact": "1",
+    "symbol_pin": "J14013_1",
+    "signal": "GATE_BL",
+    "source_net": "/INV_POWER_CH1/GATE_BL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      -5.08
+    ]
+  },
+  {
+    "board": "inverter",
+    "symbol": "PTX_Inverter_Board",
+    "unit": 4,
+    "connector": "J14013",
+    "contact": "2",
+    "symbol_pin": "J14013_2",
+    "signal": "KS_BL",
+    "source_net": "/INV_POWER_CH1/KS_BL",
+    "electrical_type": "passive",
+    "copper_pad_copies": 1,
+    "source_footprint": "connectors:SMM-102-01-L-S",
+    "pin_at_mm": [
+      -33.02,
+      -7.62
+    ]
+  }
+]

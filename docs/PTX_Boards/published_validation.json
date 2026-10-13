@@ -1,0 +1,28 @@
+{
+  "status": "published_verified",
+  "new_symbols": [
+    "PTX_PFC_Board",
+    "PTX_Inverter_Board"
+  ],
+  "contacts": 71,
+  "units": 6,
+  "required_field_errors": 0,
+  "source_symbol_to_PCB_pad_net_errors": 0,
+  "KLC_grid_font_pin_length_outline_errors": 0,
+  "native_ERC_errors": 0,
+  "native_ERC_warnings": 0,
+  "native_compiled_board_assemblies": 2,
+  "existing_symbol_AST_and_text_preserved": true,
+  "source_CAD_unchanged": true,
+  "new_symbol_toolkit_results": [
+    "[PASSED] SYMBOL: new_symbols:PTX_PFC_Board",
+    "[PASSED] SYMBOL: new_symbols:PTX_Inverter_Board"
+  ],
+  "unknown_fields": [
+    "PartNumber",
+    "Cost",
+    "Datasheet"
+  ],
+  "footprint": "intentionally blank: schematic-only / on_board no",
+  "no_carrier_footprint_or_new_3D_asset": true
+}
