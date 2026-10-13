@@ -9,57 +9,34 @@
 		(at 0 -32.5 0)
 		(layer "F.SilkS")
 		(uuid "3368f896-f332-4a91-84ac-84470c428755")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-			)
-		)
+		(effects (font (size 1.27 1.27) (thickness 0.254)))
 	)
 	(property "Value" "AIF04ZPFC-01NTL"
 		(at 0 32.5 0)
 		(layer "F.SilkS")
 		(uuid "24ff6994-7ff2-456f-9d6a-0f3e85fb6a35")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-			)
-		)
+		(effects (font (size 1.27 1.27) (thickness 0.254)))
 	)
 	(property "Datasheet" "https://www.farnell.com/datasheets/2707238.pdf"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
 		(uuid "acacb1eb-dc75-4d75-adda-edd57ce35a15")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
+		(effects (font (size 1.27 1.27) (thickness 0.15)))
 	)
 	(property "Description" "1600W Full-Brick Power Factor Correction Module"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
 		(uuid "a72c2b49-7861-4653-b676-3fc8d11ab5cb")
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-		)
+		(effects (font (size 1.27 1.27) (thickness 0.15)))
 	)
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
-			(fp_rect
+	(fp_rect
 		(start -58.62 -30.7)
 		(end 58.62 30.7)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
+		(stroke (width 0.2) (type solid))
 		(fill no)
 		(layer "F.SilkS")
 		(uuid "507240a2-6903-48ca-b348-efe7222dfe34")
@@ -67,10 +44,7 @@
 	(fp_circle
 		(center -38.1 3.5)
 		(end -37.5 3.5)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
+		(stroke (width 0.3) (type solid))
 		(fill yes)
 		(layer "F.SilkS")
 		(uuid "805cc730-d5c1-452b-9c0e-b79d4c11abfc")
@@ -79,75 +53,42 @@
 		(at -38.1 5.2 0)
 		(layer "F.SilkS")
 		(uuid "5702a279-1619-4fce-ba34-14ec1ca6ffe6")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.25)
-			)
-		)
+		(effects (font (size 1.5 1.5) (thickness 0.25)))
 	)
 	(fp_text user "16"
 		(at -38.1 -5.2 0)
 		(layer "F.SilkS")
 		(uuid "44de90c5-3210-4b14-847b-80de4f1d5225")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.25)
-			)
-		)
+		(effects (font (size 1.5 1.5) (thickness 0.25)))
 	)
 	(fp_text user "+"
 		(at -46.5 14 0)
 		(layer "F.SilkS")
 		(uuid "9b849f22-7715-4d57-9728-62bfed5f87a2")
-		(effects
-			(font
-				(size 2.2 2.2)
-				(thickness 0.35)
-			)
-		)
+		(effects (font (size 2.2 2.2) (thickness 0.35)))
 	)
 	(fp_text user "-"
 		(at -46.5 -14 0)
 		(layer "F.SilkS")
 		(uuid "a52cd3fe-954e-4bf5-ab41-dc66a9234e93")
-		(effects
-			(font
-				(size 2.2 2.2)
-				(thickness 0.35)
-			)
-		)
+		(effects (font (size 2.2 2.2) (thickness 0.35)))
 	)
 	(fp_text user "L1"
 		(at 46.5 14 0)
 		(layer "F.SilkS")
 		(uuid "00598f1b-450d-48b1-9ee6-587e3bd2ddf6")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-			)
-		)
+		(effects (font (size 1.8 1.8) (thickness 0.3)))
 	)
 	(fp_text user "L2"
 		(at 46.5 -14 0)
 		(layer "F.SilkS")
 		(uuid "bbc23970-ad6d-4f2a-a918-0410adc9e366")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-			)
-		)
+		(effects (font (size 1.8 1.8) (thickness 0.3)))
 	)
 	(fp_rect
 		(start -58.62 -30.7)
 		(end 58.62 30.7)
-		(stroke
-			(width 0.2)
-			(type solid)
-		)
+		(stroke (width 0.2) (type solid))
 		(fill no)
 		(layer "B.SilkS")
 		(uuid "8ec3a222-8361-458e-9edc-183abde1acca")
@@ -155,10 +96,7 @@
 	(fp_circle
 		(center -38.1 3.5)
 		(end -37.5 3.5)
-		(stroke
-			(width 0.3)
-			(type solid)
-		)
+		(stroke (width 0.3) (type solid))
 		(fill yes)
 		(layer "B.SilkS")
 		(uuid "d02ab907-63b8-4311-a151-6c7908c03866")
@@ -167,92 +105,48 @@
 		(at -38.1 5.2 0)
 		(layer "B.SilkS")
 		(uuid "b584db69-a480-4020-a525-1600a88839ad")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.25)
-			)
-			(justify mirror)
-		)
+		(effects (font (size 1.5 1.5) (thickness 0.25)) (justify mirror))
 	)
 	(fp_text user "16"
 		(at -38.1 -5.2 0)
 		(layer "B.SilkS")
 		(uuid "9a309674-7b30-41d0-9d68-fd8cba277c2b")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.25)
-			)
-			(justify mirror)
-		)
+		(effects (font (size 1.5 1.5) (thickness 0.25)) (justify mirror))
 	)
 	(fp_text user "+"
 		(at -46.5 14 0)
 		(layer "B.SilkS")
 		(uuid "9d9b8d49-6dac-4d44-b8e4-00c47720f4b9")
-		(effects
-			(font
-				(size 2.2 2.2)
-				(thickness 0.35)
-			)
-			(justify mirror)
-		)
+		(effects (font (size 2.2 2.2) (thickness 0.35)) (justify mirror))
 	)
 	(fp_text user "-"
 		(at -46.5 -14 0)
 		(layer "B.SilkS")
 		(uuid "8df87db2-509d-4bf6-a708-6b92e2c1b9a5")
-		(effects
-			(font
-				(size 2.2 2.2)
-				(thickness 0.35)
-			)
-			(justify mirror)
-		)
+		(effects (font (size 2.2 2.2) (thickness 0.35)) (justify mirror))
 	)
 	(fp_text user "L1"
 		(at 46.5 14 0)
 		(layer "B.SilkS")
 		(uuid "7ddac476-da4d-4ebd-a47d-de4b0190dab8")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-			)
-			(justify mirror)
-		)
+		(effects (font (size 1.8 1.8) (thickness 0.3)) (justify mirror))
 	)
 	(fp_text user "L2"
 		(at 46.5 -14 0)
 		(layer "B.SilkS")
 		(uuid "a57a5e5f-3cbd-4e50-bc6d-4251b1e746b4")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-			)
-			(justify mirror)
-		)
+		(effects (font (size 1.8 1.8) (thickness 0.3)) (justify mirror))
 	)
-		(fp_text user "TOP MOUNT SIDE"
+	(fp_text user "TOP MOUNT SIDE"
 		(at 0 0 0)
 		(layer "F.SilkS")
 		(uuid "9478620c-8071-4acb-9c02-651db2e99964")
-		(effects
-			(font
-				(size 1.8 1.8)
-				(thickness 0.3)
-			)
-		)
+		(effects (font (size 1.8 1.8) (thickness 0.3)))
 	)
 	(fp_rect
 		(start -60 -32)
 		(end 60 32)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
+		(stroke (width 0.05) (type solid))
 		(fill no)
 		(layer "F.CrtYd")
 		(uuid "59c99f45-0bd2-4372-a232-690e215147c2")
@@ -260,10 +154,7 @@
 	(fp_rect
 		(start -58.42 -30.48)
 		(end 58.42 30.48)
-		(stroke
-			(width 0.1)
-			(type solid)
-		)
+		(stroke (width 0.1) (type solid))
 		(fill no)
 		(layer "F.Fab")
 		(uuid "2c44d711-f072-4a97-9584-acd1eeaa3f06")
@@ -298,7 +189,7 @@
 	)
 	(pad "1" thru_hole rect
 		(at -38.1 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -306,7 +197,7 @@
 	)
 	(pad "2" thru_hole circle
 		(at -35.56 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -314,7 +205,7 @@
 	)
 	(pad "3" thru_hole circle
 		(at -33.02 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -322,7 +213,7 @@
 	)
 	(pad "4" thru_hole circle
 		(at -30.48 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -330,7 +221,7 @@
 	)
 	(pad "5" thru_hole circle
 		(at -27.94 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -338,7 +229,7 @@
 	)
 	(pad "6" thru_hole circle
 		(at -25.4 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -346,7 +237,7 @@
 	)
 	(pad "7" thru_hole circle
 		(at -22.86 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -354,7 +245,7 @@
 	)
 	(pad "8" thru_hole circle
 		(at -20.32 1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -362,7 +253,7 @@
 	)
 	(pad "9" thru_hole circle
 		(at -20.32 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -370,7 +261,7 @@
 	)
 	(pad "10" thru_hole circle
 		(at -22.86 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -378,7 +269,7 @@
 	)
 	(pad "11" thru_hole circle
 		(at -25.4 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -386,7 +277,7 @@
 	)
 	(pad "12" thru_hole circle
 		(at -27.94 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -394,7 +285,7 @@
 	)
 	(pad "13" thru_hole circle
 		(at -30.48 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -402,7 +293,7 @@
 	)
 	(pad "14" thru_hole circle
 		(at -33.02 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -410,7 +301,7 @@
 	)
 	(pad "15" thru_hole circle
 		(at -35.56 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -418,7 +309,7 @@
 	)
 	(pad "16" thru_hole circle
 		(at -38.1 -1.27)
-		(size 2 2)
+		(size 1.8 1.8)
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -490,9 +381,7 @@
 	)
 	(embedded_fonts no)
 	(model "${KICAD_GITHUB}/3dmodels/power_gen/Converter_PFC_Artesyn_AIF04ZPFC-01NTL.step"
-		(offset
-			(xyz 0 0 0)
-		)
+		(offset (xyz 0 0 0))
 		(scale
 			(xyz 1 1 1)
 		)
