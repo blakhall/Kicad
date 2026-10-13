@@ -8,33 +8,18 @@
 	(property "Reference" "REF**"
 		(at 0 -16.5 0)
 		(layer "F.SilkS")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
+		(effects (font (size 1 1) (thickness 0.15)))
 	)
 	(property "Value" "C_Celem_CSM_Nano_L40.0mm_W30.2mm"
 		(at 0 16.5 0)
 		(layer "F.Fab")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
+		(effects (font (size 1 1) (thickness 0.15)))
 	)
 	(property "Footprint" ""
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
+		(effects (font (size 1 1) (thickness 0.15)))
 	)
 	(attr through_hole)
 	(fp_line
@@ -131,10 +116,11 @@
 		(stroke (width 0.120) (type solid))
 		(layer "F.SilkS")
 	)
-	(fp_line
-		(start -20.200 -13.000)
-		(end -17.900 -15.300)
-		(stroke (width 0.200) (type solid))
+	(fp_circle
+		(center -20.85 -14.0)
+		(end -20.6 -14.0)
+		(stroke (width 0.12) (type solid))
+		(fill solid)
 		(layer "F.SilkS")
 	)
 	(fp_line
@@ -187,7 +173,11 @@
 	)
 	(model "${KICAD_GITHUB}/3dmodels/power_gen/Celem_CSM_Nano.step"
 		(offset (xyz 0.0000 0.0000 0.0000))
-		(scale (xyz 1.0000 1.0000 1.0000))
-		(rotate (xyz 0.0000 0.0000 0.0000))
+		(scale
+			(xyz 1.0000 1.0000 1.0000)
+		)
+		(rotate
+			(xyz 0.0000 0.0000 0.0000)
+		)
 	)
 )
