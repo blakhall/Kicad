@@ -1,0 +1,70 @@
+{
+  "parts": [
+    {
+      "Manufacturer": "Kingbright",
+      "PartNumber": "APT1608LZGCK",
+      "symbol": "common:LED",
+      "footprint": "common:LED_0603_1608Metric_H0.75",
+      "Datasheet": "https://www.kingbrightusa.com/images/catalog/spec/apt1608lzgck.pdf",
+      "Cost": null
+    }
+  ],
+  "geometry_evidence": {
+    "source": "https://www.kingbrightusa.com/images/catalog/3D/STEP/APT1608.STEP",
+    "datasheet": "https://www.kingbrightusa.com/images/catalog/spec/apt1608lzgck.pdf",
+    "original_sha256": "02E16614AB736F6531ED65BAE784290547BCAF57D8A1D877A15F91CC68C5E557",
+    "manufacturer_model_dimensions_mm": [
+      1.6110002000000003,
+      0.7501001,
+      0.800000100000088
+    ],
+    "alignment": "Rotate manufacturer Y-up frame 90 degrees about X; translate lowest contact face to Z=0. Preserve X=0 package center with pad1 K on negative X; no footprint model transforms.",
+    "normalized_bounds_mm": [
+      -0.8010001000000003,
+      0.8100000999999999,
+      -0.4000001000000878,
+      0.4000000000000002,
+      -1.1002216831004514e-17,
+      0.7501000999999999
+    ],
+    "selection": [
+      {
+        "candidate": "common:LED_0603_1608Metric",
+        "model_height_mm": 1.1,
+        "decision": "Reuse lands/Fab/pin mapping; reject model for selected 0.75mm body."
+      },
+      {
+        "candidate": "common:LED_1608_G / common/led/led-1608-green.step",
+        "model_height_mm": 0.6,
+        "decision": "Reject 0.6mm body; absolute-path reference is also unsuitable."
+      },
+      {
+        "candidate": "KiCad LED_SMD:LED_0603_1608Metric",
+        "decision": "Same generic lands/package; exact-height manufacturer CAD available, use that for shared height variant."
+      }
+    ],
+    "land_comparison_mm": {
+      "manufacturer_pad_size": [
+        0.8,
+        0.8
+      ],
+      "manufacturer_pad_pitch": 1.65,
+      "reused_pad_size": [
+        0.875,
+        0.95
+      ],
+      "reused_pad_pitch": 1.575,
+      "decision": "Shared IPC nominal lands keep outer toe extent ±1.225mm; center shift 0.0375mm per pad, pad length +0.075mm and width +0.15mm. Body contacts ±0.5 to ±0.8mm sit fully on the shared lands. Larger transverse solder area accepted; manufacturer exact lands not claimed."
+    },
+    "symbol_reused": "common:LED",
+    "pin_mapping": {
+      "1": "K",
+      "2": "A"
+    },
+    "new_model_type": "manufacturer CAD normalized; not generated envelope",
+    "footprint": "common:LED_0603_1608Metric_H0.75",
+    "model": "${KICAD_GITHUB}/3dmodels/common/LED_0603_1608Metric_H0.75.step",
+    "cost": null
+  },
+  "catalog_registration_is_not_purchase_approval": true
+}
