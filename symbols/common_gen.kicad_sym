@@ -1587,6 +1587,30 @@
 				) hide
 			)
 		)
+		(property "Manufacturer" "onsemi"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide
+			)
+		)
+		(property "PartNumber" "LM321SN3T1G"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide
+			)
+		)
+		(property "Cost" "0"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				) hide
+			)
+		)
 		(symbol "LM321SN3T1G_0_1"
 			(polyline
 				(pts
