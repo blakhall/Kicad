@@ -5648,6 +5648,268 @@
       (font
         (size 1 1))
       (hide yes))))
+(symbol "ACT1210-510-2P-TL00"
+  (pin_names
+    (offset 0.254)
+    (hide yes))
+  (exclude_from_sim no)
+  (in_bom yes)
+  (on_board yes)
+  (in_pos_files yes)
+  (duplicate_pin_numbers_are_jumpers no)
+  (symbol "ACT1210-510-2P-TL00_0_1"
+    (circle
+      (center -3.048 1.524)
+      (radius 0.254)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type outline)))
+    (circle
+      (center -3.048 -1.27)
+      (radius 0.254)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type outline)))
+    (polyline
+      (pts
+        (xy -2.54 2.032)
+        (xy -2.54 2.54))
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (polyline
+      (pts
+        (xy -2.54 0.508)
+        (xy 2.54 0.508))
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (polyline
+      (pts
+        (xy -2.54 -2.032)
+        (xy -2.54 -2.54))
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start -1.524 2.032)
+      (mid -2.032 1.5262)
+      (end -2.54 2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start -2.54 -2.032)
+      (mid -2.032 -1.5262)
+      (end -1.524 -2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start -0.508 2.032)
+      (mid -1.016 1.5262)
+      (end -1.524 2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start -1.524 -2.032)
+      (mid -1.016 -1.5262)
+      (end -0.508 -2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start 0.508 2.032)
+      (mid 0 1.5262)
+      (end -0.508 2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start -0.508 -2.032)
+      (mid 0 -1.5262)
+      (end 0.508 -2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start 1.524 2.032)
+      (mid 1.016 1.5262)
+      (end 0.508 2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start 0.508 -2.032)
+      (mid 1.016 -1.5262)
+      (end 1.524 -2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start 2.54 2.032)
+      (mid 2.032 1.5262)
+      (end 1.524 2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (arc
+      (start 1.524 -2.032)
+      (mid 2.032 -1.5262)
+      (end 2.54 -2.032)
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (polyline
+      (pts
+        (xy 2.54 2.54)
+        (xy 2.54 2.032))
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (polyline
+      (pts
+        (xy 2.54 -0.508)
+        (xy -2.54 -0.508))
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none)))
+    (polyline
+      (pts
+        (xy 2.54 -2.032)
+        (xy 2.54 -2.54))
+      (stroke
+        (width 0)
+        (type default))
+      (fill
+        (type none))))
+  (symbol "ACT1210-510-2P-TL00_1_1"
+    (pin passive line
+      (at -5.08 2.54 0)
+      (length 2.54)
+      (name "1"
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (number "1"
+        (effects
+          (font
+            (size 1.27 1.27)))))
+    (pin passive line
+      (at 5.08 2.54 180)
+      (length 2.54)
+      (name "4"
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (number "4"
+        (effects
+          (font
+            (size 1.27 1.27)))))
+    (pin passive line
+      (at -5.08 -2.54 0)
+      (length 2.54)
+      (name "2"
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (number "2"
+        (effects
+          (font
+            (size 1.27 1.27)))))
+    (pin passive line
+      (at 5.08 -2.54 180)
+      (length 2.54)
+      (name "3"
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (number "3"
+        (effects
+          (font
+            (size 1.27 1.27))))))
+  (embedded_fonts no)
+  (property "Reference" "L"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))))
+  (property "Value" "ACT1210-510-2P-TL00"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))))
+  (property "Footprint" "dsp_emc:ACT1210D-510-2P-TL00"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes)))
+  (property "Datasheet" "https://product.tdk.cn/system/files/dam/doc/product/emc/emc/cmf_cmc/catalog/cmf_automotive_signal_act1210_zh.pdf"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes)))
+  (property "Description" "CAN-BUS/FlexRay common mode choke; 51uH +50/-30% @100kHz; Zc 1000ohm min / 2600ohm typ @10MHz; stray L 0.09uH; DCR 0.7ohm max; 200mA; -55 to +150C; AEC-Q200; winding 1-4 / 2-3; same 3225 package as ACT1210D so the ACT1210D footprint is reused"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes)))
+  (property "Manufacturer" "TDK"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes)))
+  (property "PartNumber" "ACT1210-510-2P-TL00"
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes)))
+  (property "Cost" ""
+    (at 0 0 0)
+    (effects
+      (font
+        (size 1 1))
+      (hide yes))))
 (symbol "ESD2CAN24DCKRQ1"
   (pin_names
     (hide yes))
