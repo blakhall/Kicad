@@ -5886,7 +5886,7 @@
       (font
         (size 1 1))
       (hide yes)))
-  (property "Description" "CAN-BUS/FlexRay common mode choke; 51uH +50/-30% @100kHz; Zc 1000ohm min / 2600ohm typ @10MHz; stray L 0.09uH; DCR 0.7ohm max; 200mA; -55 to +150C; AEC-Q200; winding 1-4 / 2-3; same 3225 package as ACT1210D so the ACT1210D footprint is reused"
+  (property "Description" "CAN-BUS/FlexRay common mode choke; 51uH +50/-30% @100kHz; Zc 2600ohm typ @10MHz; DCR 0.7ohm max; 200mA; -55 to +150C; AEC-Q200; winding 1-4 / 2-3; ACT1210D footprint reused (same 3225 package)"
     (at 0 0 0)
     (effects
       (font
