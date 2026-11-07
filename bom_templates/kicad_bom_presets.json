@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "note": "KiCad 10 네이티브 BOM 프리셋이다. `.kicad_pro` 의 schematic.bom_presets 배열에 그대로 넣으면 KiCad BOM 창과 `kicad-cli sch export bom --preset \"<이름>\"` 에서 쓸 수 있다. 사내 규약 자체는 common_instance_bom.json 을 따른다 — 이 파일은 그 규약의 KiCad 구현본이다.",
+  "source_convention": "common_instance_bom.json",
+  "bom_presets": [
+    {
+      "name": "사내 전체",
+      "exclude_dnp": false,
+      "include_excluded_from_bom": false,
+      "group_symbols": true,
+      "filter_string": "",
+      "sort_asc": true,
+      "sort_field": "Reference",
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "PartNumber",
+          "name": "PartNumber",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "LCSC",
+          "name": "LCSC",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Description",
+          "name": "Description",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Cost",
+          "name": "Cost",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "InBOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": false
+        }
+      ]
+    },
+    {
+      "name": "JLC 조립",
+      "exclude_dnp": true,
+      "include_excluded_from_bom": false,
+      "group_symbols": true,
+      "filter_string": "",
+      "sort_asc": true,
+      "sort_field": "Reference",
+      "fields_ordered": [
+        {
+          "group_by": true,
+          "label": "Comment",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Designator",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "LCSC Part #",
+          "name": "LCSC",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "MPN",
+          "name": "PartNumber",
+          "show": true
+        }
+      ]
+    }
+  ]
+}

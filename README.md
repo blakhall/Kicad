@@ -257,3 +257,37 @@
 - 발주 전에는 6절의 제조사 기준으로 실크 글자 높이·선폭, 최소 선폭/간격, 비아, 외곽 동박 간격을 확인한다.
 - 스크립트로 회로도나 PCB를 생성한 경우, 사용자가 KiCad에서 직접 수정한 뒤에는 **다시 생성하지 않는다**(수정 내용이 덮어써진다). 이후에는 KiCad 파일을 기준으로 작업한다.
 - 사용자가 KiCad에서 파일을 열어 둔 상태(`~*.lck`)에서는 파일을 고치지 않는다.
+
+### 7.5 BOM 템플릿 (2026-11-07 추가)
+
+`bom_templates/`에 파일이 두 개 있고 **성격이 다르다.**
+
+| 파일 | 성격 |
+|---|---|
+| `common_instance_bom.json` | **사내 규약 문서.** 어떤 필드를 쓰고 무엇으로 묶는지, 수량·DNP·원가 정책. KiCad가 읽는 형식이 **아니다** |
+| `kicad_bom_presets.json` | 위 규약의 **KiCad 구현본.** `.kicad_pro`의 `schematic.bom_presets` 배열에 넣는 네이티브 프리셋 |
+
+KiCad 10의 BOM 템플릿은 **프로젝트 파일 안의 `schematic.bom_presets`**다.
+별도 폴더에서 자동으로 읽어 가지 않으므로, 새 프로젝트를 만들면
+`kicad_bom_presets.json`의 `bom_presets` 배열을 그 프로젝트의 `.kicad_pro`에 복사해 넣는다.
+
+프리셋은 두 개다.
+
+| 이름 | 용도 | 열 |
+|---|---|---|
+| **사내 전체** | 사내 확인용 전체 BOM | Reference, Qty, Value, Footprint, Manufacturer, PartNumber, LCSC, Description, Datasheet, Cost, DNP |
+| **JLC 조립** | JLCPCB 업로드 형식 | Comment, Designator, Footprint, LCSC Part #, Manufacturer, MPN (`exclude_dnp`) |
+
+쓰는 법 — KiCad BOM 창에서 고르거나, CLI에서 이름으로 부른다.
+
+```
+kicad-cli sch export bom --preset "JLC 조립" -o <board>_bom_jlc.csv <board>.kicad_sch
+```
+
+**주의 두 가지.**
+
+- **`LCSC` 필드가 라이브러리 심볼에 없다.** 지금은 열만 나오고 전부 빈 칸이다
+  (2026-11-07 기준 diff_probe 51행·dac_bd 14행·rogowski 24행 모두 0건 채워짐).
+  심볼에 `LCSC`를 채우기 전까지는 발주 쪽에서 따로 넣어야 한다.
+- **프리셋은 보드 전체를 뽑는다.** 조립에서 뺀 부품(스루홀 별도 구매, 재고 문제로 제외한 것)은
+  걸러 주지 않는다. 발주 자료는 이 출력에서 제외 항목을 덜어낸 뒤 만든다.
