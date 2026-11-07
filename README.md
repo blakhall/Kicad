@@ -271,12 +271,18 @@ KiCad 10의 BOM 템플릿은 **프로젝트 파일 안의 `schematic.bom_presets
 별도 폴더에서 자동으로 읽어 가지 않으므로, 새 프로젝트를 만들면
 `kicad_bom_presets.json`의 `bom_presets` 배열을 그 프로젝트의 `.kicad_pro`에 복사해 넣는다.
 
-프리셋은 두 개다.
+프리셋은 세 개다.
 
 | 이름 | 용도 | 열 |
 |---|---|---|
 | **사내 전체** | 사내 확인용 전체 BOM | Reference, Qty, Value, Footprint, Manufacturer, PartNumber, LCSC, Description, Datasheet, Cost, DNP |
 | **JLC 조립** | JLCPCB 업로드 형식 | Comment, Designator, Footprint, LCSC Part #, Manufacturer, MPN (`exclude_dnp`) |
+| **국내 발주** | 국내업체 제출용 (열 이름 한글) | 지정자, 수량, 값, 풋프린트, 제조사, 품번 (`exclude_dnp`) |
+
+**"국내 발주"가 "사내 전체"와 결정적으로 다른 점은 `Description`으로 묶지 않는다는 것이다.**
+같은 품번인데 인스턴스별 설계 메모가 다르면 그룹이 쪼개진다.
+2026-11-07 diff_probe에서 **43행이 68행으로 쪼개졌다.** 구매용 BOM은 같은 품번이 한 줄이어야 한다.
+LCSC 열도 없앴다 — JLCPCB 전용 번호다.
 
 쓰는 법 — KiCad BOM 창에서 고르거나, CLI에서 이름으로 부른다.
 
