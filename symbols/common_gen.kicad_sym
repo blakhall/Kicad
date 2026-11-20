@@ -17135,7 +17135,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -15.24 33.02 0)
+			(at -17.78 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17145,7 +17145,7 @@
 			)
 		)
 		(property "Value" "HD3SS3220RNHR"
-			(at -15.24 -33.02 0)
+			(at -17.78 -33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17244,8 +17244,8 @@
 		)
 		(symbol "HD3SS3220RNHR_0_1"
 			(rectangle
-				(start -15.24 27.94)
-				(end 15.24 -27.94)
+				(start -17.78 27.94)
+				(end 17.78 -27.94)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -17257,7 +17257,7 @@
 		)
 		(symbol "HD3SS3220RNHR_1_1"
 			(pin bidirectional line
-				(at -17.78 17.78 0)
+				(at -20.32 15.24 0)
 				(length 2.54)
 				(name "TXP"
 					(effects
@@ -17275,7 +17275,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 15.24 0)
+				(at -20.32 12.7 0)
 				(length 2.54)
 				(name "TXN"
 					(effects
@@ -17293,7 +17293,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 12.7 0)
+				(at -20.32 10.16 0)
 				(length 2.54)
 				(name "RXP"
 					(effects
@@ -17311,7 +17311,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 10.16 0)
+				(at -20.32 7.62 0)
 				(length 2.54)
 				(name "RXN"
 					(effects
@@ -17329,7 +17329,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 5.08 0)
+				(at -20.32 2.54 0)
 				(length 2.54)
 				(name "CC1"
 					(effects
@@ -17347,7 +17347,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -17.78 2.54 0)
+				(at -20.32 0 0)
 				(length 2.54)
 				(name "CC2"
 					(effects
@@ -17365,7 +17365,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 0 0)
+				(at -20.32 -2.54 0)
 				(length 2.54)
 				(name "VBUS_DET"
 					(effects
@@ -17383,7 +17383,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -5.08 0)
+				(at -20.32 -7.62 0)
 				(length 2.54)
 				(name "PORT"
 					(effects
@@ -17401,7 +17401,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -7.62 0)
+				(at -20.32 -10.16 0)
 				(length 2.54)
 				(name "CURRENT_MODE"
 					(effects
@@ -17419,7 +17419,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -10.16 0)
+				(at -20.32 -12.7 0)
 				(length 2.54)
 				(name "ADDR"
 					(effects
@@ -17437,7 +17437,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -12.7 0)
+				(at -20.32 -15.24 0)
 				(length 2.54)
 				(name "~{ENn_CC}"
 					(effects
@@ -17455,7 +17455,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -15.24 0)
+				(at -20.32 -17.78 0)
 				(length 2.54)
 				(name "~{ENn_MUX}"
 					(effects
@@ -17472,26 +17472,8 @@
 					)
 				)
 			)
-			(pin input line
-				(at -17.78 -17.78 0)
-				(length 2.54)
-				(name "~{VCONN_FAULT}"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
 			(pin bidirectional line
-				(at 17.78 17.78 180)
+				(at 20.32 17.78 180)
 				(length 2.54)
 				(name "TX1P"
 					(effects
@@ -17509,7 +17491,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 15.24 180)
+				(at 20.32 15.24 180)
 				(length 2.54)
 				(name "TX1N"
 					(effects
@@ -17527,7 +17509,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 12.7 180)
+				(at 20.32 12.7 180)
 				(length 2.54)
 				(name "RX1P"
 					(effects
@@ -17545,7 +17527,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 10.16 180)
+				(at 20.32 10.16 180)
 				(length 2.54)
 				(name "RX1N"
 					(effects
@@ -17563,7 +17545,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 5.08 180)
+				(at 20.32 5.08 180)
 				(length 2.54)
 				(name "TX2P"
 					(effects
@@ -17581,7 +17563,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 2.54 180)
+				(at 20.32 2.54 180)
 				(length 2.54)
 				(name "TX2N"
 					(effects
@@ -17599,7 +17581,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 0 180)
+				(at 20.32 0 180)
 				(length 2.54)
 				(name "RX2P"
 					(effects
@@ -17617,7 +17599,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -2.54 180)
+				(at 20.32 -2.54 180)
 				(length 2.54)
 				(name "RX2N"
 					(effects
@@ -17635,7 +17617,7 @@
 				)
 			)
 			(pin open_collector line
-				(at 17.78 -7.62 180)
+				(at 20.32 -7.62 180)
 				(length 2.54)
 				(name "DIR"
 					(effects
@@ -17652,10 +17634,10 @@
 					)
 				)
 			)
-			(pin open_collector line
-				(at 17.78 -10.16 180)
+			(pin bidirectional line
+				(at 20.32 -10.16 180)
 				(length 2.54)
-				(name "OUT1"
+				(name "SDA/OUT1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17670,10 +17652,10 @@
 					)
 				)
 			)
-			(pin open_collector line
-				(at 17.78 -12.7 180)
+			(pin bidirectional line
+				(at 20.32 -12.7 180)
 				(length 2.54)
-				(name "OUT2"
+				(name "SCL/OUT2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -17689,7 +17671,7 @@
 				)
 			)
 			(pin open_collector line
-				(at 17.78 -15.24 180)
+				(at 20.32 -15.24 180)
 				(length 2.54)
 				(name "~{INT}/OUT3"
 					(effects
@@ -17707,7 +17689,7 @@
 				)
 			)
 			(pin open_collector line
-				(at 17.78 -17.78 180)
+				(at 20.32 -17.78 180)
 				(length 2.54)
 				(name "~{ID}"
 					(effects
@@ -17717,6 +17699,24 @@
 					)
 				)
 				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 20.32 -20.32 180)
+				(length 2.54)
+				(name "~{VCONN_FAULT}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
 					(effects
 						(font
 							(size 1.27 1.27)
