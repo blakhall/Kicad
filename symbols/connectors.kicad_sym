@@ -13142,7 +13142,7 @@
 			)
 		)
 		(property "Value" "031-6575"
-			(at -5.08 -12.7 0)
+			(at -5.08 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13162,7 +13162,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.amphenolrf.com/downloads/dl/file/id/2221/product/644/031_6575_customer_drawing.pdf"
+		(property "Datasheet" "https://www.amphenolrf.com/en-us/part/031-6575/2397/"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13173,7 +13173,7 @@
 				)
 			)
 		)
-		(property "Description" "BNC jack, 50 ohm, right angle, PCB through-hole"
+		(property "Description" "Dual-port stacked BNC jack (16 mm pitch), 50 ohm, right angle, isolated, PCB through-hole. 1/2 = upper port center/outer, 3/4 = lower port center/outer (from Amphenol STEP; verify by continuity)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13217,7 +13217,7 @@
 				)
 			)
 		)
-		(property "ki_keywords" "BNC coaxial connector"
+		(property "ki_keywords" "BNC coaxial connector dual stacked"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13254,9 +13254,9 @@
 		)
 		(symbol "031-6575_1_1"
 			(pin passive line
-				(at -7.62 0 0)
+				(at -7.62 5.08 0)
 				(length 2.54)
-				(name "In"
+				(name "IN_A"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13272,9 +13272,9 @@
 				)
 			)
 			(pin passive line
-				(at 0 -10.16 90)
+				(at -7.62 2.54 0)
 				(length 2.54)
-				(name "Ext"
+				(name "EXT_A"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13290,10 +13290,9 @@
 				)
 			)
 			(pin passive line
-				(at 0 -10.16 90)
+				(at -7.62 -2.54 0)
 				(length 2.54)
-				(hide yes)
-				(name "Ext"
+				(name "IN_B"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -13309,10 +13308,9 @@
 				)
 			)
 			(pin passive line
-				(at 0 -10.16 90)
+				(at -7.62 -5.08 0)
 				(length 2.54)
-				(hide yes)
-				(name "Ext"
+				(name "EXT_B"
 					(effects
 						(font
 							(size 1.27 1.27)
