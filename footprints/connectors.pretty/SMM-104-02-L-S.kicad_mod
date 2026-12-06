@@ -1,7 +1,7 @@
 (footprint "SMM-104-02-L-S" (version 20241229) (generator "pcbnew") (layer "F.Cu")
     (descr "Samtec SMM-104-02-L-S, 4 contacts, 2.00mm pitch; mating TMM 0.50mm square post; manufacturer recommended 1.02x2.29mm alternating SMT lands, no LC locating holes; pad-1 origin.") (tags "Samtec SMM 2.00mm low-profile socket")
     (attr smd )
-    (property "Reference" "REF**" (at 0 -6) (layer "F.SilkS") (effects (font (size .8 .8) (thickness .12))))
+    (property "Reference" "REF**" (at 0 -6) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
     (property "Value" "SMM-104-02-L-S" (at 0 4) (layer "F.Fab") (effects (font (size .7 .7) (thickness .1)) (hide yes)))
     (fp_line
 	(start -1.000000 -2.524)
@@ -151,36 +151,36 @@
 )(fp_line
 	(start -1.120000 -2.644)
 	(end -0.770000 -2.644)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_line
 	(start -1.120000 -2.644)
 	(end -1.120000 -0.404)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_line
 	(start 7.120000 -2.644)
 	(end 7.120000 -0.404)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_line
 	(start 7.120000 -0.404)
 	(end 6.770000 -0.404)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_line
 	(start -0.900000 -0.024)
 	(end -1.100000 0.176)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_line
 	(start -1.100000 0.176)
 	(end -0.700000 0.176)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_line
 	(start -0.700000 0.176)
 	(end -0.900000 -0.024)
-	(stroke (width 0.12) (type solid))
+	(stroke (width 0.15) (type solid))
 	(layer "F.SilkS")
 )(fp_text user "${REFERENCE}" (at 3 -1.524) (layer "F.Fab") (effects (font (size 0.5 0.5) (thickness .1))))(model "${KICAD_GITHUB}/3dmodels/connectors/SMM-104-02-L-S.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))

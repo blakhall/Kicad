@@ -31,7 +31,7 @@
     (start -2.4 -15.15)
     (end 39.9 15.15)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type solid))
     (fill none)
     (layer "F.SilkS"))

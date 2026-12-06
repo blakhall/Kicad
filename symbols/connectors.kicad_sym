@@ -2750,7 +2750,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "HFBR-2412T:HFBR-X41XT"
+		(property "Footprint" "connectors:HFBR-X41XT"
 			(at 0 0 0)
 			(effects
 				(font

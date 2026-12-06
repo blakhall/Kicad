@@ -58,7 +58,7 @@
 		(start -53 -30.5)
 		(end 53 30.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -69,7 +69,7 @@
 		(start 46.5 -13.5)
 		(end 49.5 13.5)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -80,7 +80,7 @@
 		(center -46.5 -24)
 		(end -43.337722 -24)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -91,7 +91,7 @@
 		(center -45 22)
 		(end -41.837722 22)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -102,7 +102,7 @@
 		(center 46.5 -24)
 		(end 49.662278 -24)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -113,7 +113,7 @@
 		(center 46.5 24)
 		(end 49.662278 24)
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill no)
@@ -220,7 +220,7 @@
 		(uuid "72e6eb83-975a-4026-ba0d-46e0c8a18002")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_gen/power_module_62mm.stp"
+	(model "${KICAD_GITHUB}/3dmodels/power_gen/power_module_62mm.stp"
 		(offset
 			(xyz 86.5 3 69.1)
 		)

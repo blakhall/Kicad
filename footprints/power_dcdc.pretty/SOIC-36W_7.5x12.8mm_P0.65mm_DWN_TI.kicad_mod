@@ -55,7 +55,7 @@
 		(start -3.85 -6.55)
 		(end 3.85 -6.55)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -65,7 +65,7 @@
 		(start -3.85 6.55)
 		(end 3.85 6.55)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -379,7 +379,7 @@
 		(uuid "3730b1e0-eb0e-468d-bf33-fbecbac63138")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_dcdc/SOIC-36W_7.5x12.8mm_P0.65mm_DWN_TI.step"
+	(model "${KICAD_GITHUB}/3dmodels/power_dcdc/SOIC-36W_7.5x12.8mm_P0.65mm_DWN_TI.step"
 		(offset
 			(xyz 0 0 0)
 		)

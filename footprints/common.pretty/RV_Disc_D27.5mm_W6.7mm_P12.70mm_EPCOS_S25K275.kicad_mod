@@ -48,25 +48,25 @@
 	(fp_line
 		(start -13.950 -3.550)
 		(end 13.950 -3.550)
-		(stroke (width 0.120) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer F.SilkS)
 	)
 	(fp_line
 		(start 13.950 -3.550)
 		(end 13.950 3.550)
-		(stroke (width 0.120) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer F.SilkS)
 	)
 	(fp_line
 		(start 13.950 3.550)
 		(end -13.950 3.550)
-		(stroke (width 0.120) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer F.SilkS)
 	)
 	(fp_line
 		(start -13.950 3.550)
 		(end -13.950 -3.550)
-		(stroke (width 0.120) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer F.SilkS)
 	)
 	(fp_line

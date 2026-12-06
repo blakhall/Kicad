@@ -120,7 +120,7 @@
 			(xy -3.8 -2.6) (xy -4.04 -2.93) (xy -3.56 -2.93) (xy -3.8 -2.6)
 		)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(fill yes)
@@ -260,7 +260,7 @@
 		(uuid "327989e4-00a3-49e4-a0c5-44c0b5910094")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_gen/infineon-pg-lhdso-10-3-3d-01-stp-package-en.stp"
+	(model "${KICAD_GITHUB}/3dmodels/power_gen/infineon-pg-lhdso-10-3-3d-01-stp-package-en.stp"
 		(offset
 			(xyz 0 0 0)
 		)

@@ -10,8 +10,8 @@
     (uuid "6e4d363c-724f-4a29-b998-70ab624dfb02")
     (effects
       (font
-        (size 0.8 0.8)
-        (thickness 0.12))))
+        (size 1 1)
+        (thickness 0.15))))
   (property "Value" "FTSH-104-03-L-DV"
     (at 0 0 0)
     (layer "F.Fab")
@@ -42,7 +42,7 @@
     (start -2.72 1.832)
     (end -2.72 2.232)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS")
     (uuid "cdb34d3f-9a8a-4c51-9f63-69c8a14ef153"))
@@ -50,7 +50,7 @@
     (start -2.66 -0.5)
     (end -2.66 0.5)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS")
     (uuid "f2fa1f64-c13e-4439-8225-0e7825d340c1"))
@@ -58,7 +58,7 @@
     (start 2.66 -0.5)
     (end 2.66 0.5)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS")
     (uuid "20e44871-8c58-4738-b5d8-fae5a5ba2fb4"))

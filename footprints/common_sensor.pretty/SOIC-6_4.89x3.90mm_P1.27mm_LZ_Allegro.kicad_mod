@@ -55,7 +55,7 @@
 		(start -2.05 -2.56)
 		(end 2.05 -2.56)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -65,7 +65,7 @@
 		(start -2.05 2.56)
 		(end 2.05 2.56)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -199,7 +199,7 @@
 		(uuid "79400f9f-d21e-4bb3-80b2-bfc3a9248340")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/common_sensor/SOIC-6_4.89x3.90mm_P1.27mm_LZ_Allegro.step"
+	(model "${KICAD_GITHUB}/3dmodels/common_sensor/SOIC-6_4.89x3.90mm_P1.27mm_LZ_Allegro.step"
 		(offset
 			(xyz 0 0 0)
 		)

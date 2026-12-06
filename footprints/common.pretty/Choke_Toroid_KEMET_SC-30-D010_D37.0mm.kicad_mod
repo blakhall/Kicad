@@ -62,14 +62,14 @@
 	(fp_circle
 		(center 0.000 0.000)
 		(end 18.700 0.000)
-		(stroke (width 0.120) (type solid))
+		(stroke (width 0.15) (type solid))
 		(fill none)
 		(layer "F.SilkS")
 	)
 	(fp_circle
 		(center -15.000 -10.500)
 		(end -14.500 -10.500)
-		(stroke (width 0.120) (type solid))
+		(stroke (width 0.15) (type solid))
 		(fill solid)
 		(layer "F.SilkS")
 	)

@@ -9,7 +9,7 @@
     (layer "F.SilkS")
     (effects
       (font
-        (size 0.8 0.8))))
+        (size 1 1))))
   (property "Value" "DSP_F28P550_40x30_Module"
     (at 0 16 0)
     (layer "F.Fab")
@@ -224,35 +224,35 @@
     (start 14.3659 -8.975999999999999)
     (end 14.3659 -12.024000000000001)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -14.3659 -8.975999999999999)
     (end -14.3659 -12.024000000000001)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -14.95 -12.1129)
     (end -15.45 -11.812899999999999)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -15.45 -11.812899999999999)
     (end -15.45 -12.4129)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -15.45 -12.4129)
     (end -14.95 -12.1129)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (model "${KICAD_GITHUB}/3dmodels/dsp_connectors/CLP-122-02-L-D.step"
@@ -476,35 +476,35 @@
     (start 14.3659 12.024000000000001)
     (end 14.3659 8.975999999999999)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -14.3659 12.024000000000001)
     (end -14.3659 8.975999999999999)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -14.95 8.8871)
     (end -15.45 9.187100000000001)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -15.45 9.187100000000001)
     (end -15.45 8.5871)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -15.45 8.5871)
     (end -14.95 8.8871)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (model "${KICAD_GITHUB}/3dmodels/dsp_connectors/CLP-122-02-L-D.step"

@@ -265,7 +265,7 @@
 	(fp_rect
 		(start 10.15 -8.17)
 		(end 60.15 41.83)
-		(stroke (width 0.12) (type default))
+		(stroke (width 0.15) (type default))
 		(fill none)
 		(layer "F.SilkS")
 	)

@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at -5.715 -5.2624 0)
 		(layer "F.SilkS")
-		(effects (font (size 0.8 0.8) (thickness 0.12)))
+		(effects (font (size 1 1) (thickness 0.15)))
 	)
 	(property "Value" "Samtec_CLP-110-02-L-D"
 		(at -5.715 2.0366 0)
@@ -65,19 +65,19 @@
 	(fp_line
 		(start -12.400899999999998 -2.9869)
 		(end -12.400899999999998 -0.23889999999999997)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start 0.9709000000000002 -2.9869)
 		(end 0.9709000000000002 -0.23889999999999997)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start -0.35 0.95)
 		(end 0.35 0.95)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 	)
 	(pad "1" smd roundrect

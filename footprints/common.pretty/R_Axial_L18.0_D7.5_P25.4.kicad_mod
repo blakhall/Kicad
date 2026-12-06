@@ -48,7 +48,7 @@
 		(start -9.0 -3.95)
 		(end 9.0 -3.95)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -57,7 +57,7 @@
 		(start -9.0 3.95)
 		(end 9.0 3.95)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")

@@ -56,7 +56,7 @@
 		(start -1.685 -0.96)
 		(end -1.685 0.96)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -66,7 +66,7 @@
 		(start -1.685 0.96)
 		(end 1 0.96)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -76,7 +76,7 @@
 		(start 1 -0.96)
 		(end -1.685 -0.96)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -198,7 +198,7 @@
 		(uuid "9cd81ef2-ce7a-4ce5-95ad-018fe2fa49f2")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/common/led/led-2012-green.step"
+	(model "${KICAD_GITHUB}/3dmodels/common/led/led-2012-green.step"
 		(offset
 			(xyz 0 0 0)
 		)

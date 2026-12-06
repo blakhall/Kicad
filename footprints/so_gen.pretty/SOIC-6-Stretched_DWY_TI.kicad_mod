@@ -105,7 +105,7 @@
 		(start -3.85 -2.46)
 		(end 3.85 -2.46)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -115,7 +115,7 @@
 		(start -3.85 2.46)
 		(end 3.85 2.46)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -208,7 +208,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "11223344-0022-0000-0000-000000000022")
 	)
-	(model "D:/huni/data/github/Kicad/3dmodels/so_gen/SOIC-6-Stretched_DWY_TI.step"
+	(model "${KICAD_GITHUB}/3dmodels/so_gen/SOIC-6-Stretched_DWY_TI.step"
 		(offset
 			(xyz 0 0 0)
 		)

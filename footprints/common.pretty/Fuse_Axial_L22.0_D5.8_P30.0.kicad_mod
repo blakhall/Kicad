@@ -38,14 +38,14 @@
     (start -11 -3.1)
     (end 11 -3.1)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (fp_line
     (start -11 3.1)
     (end 11 3.1)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS"))
   (pad "1" thru_hole circle

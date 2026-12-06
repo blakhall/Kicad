@@ -94,7 +94,7 @@
 		(start -12.85 -12.85)
 		(end 12.85 -12.85)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -104,7 +104,7 @@
 		(start 12.85 -12.85)
 		(end 12.85 12.85)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -114,7 +114,7 @@
 		(start 12.85 12.85)
 		(end -12.85 12.85)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -124,7 +124,7 @@
 		(start -12.85 12.85)
 		(end -12.85 -12.85)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -231,7 +231,7 @@
 		(uuid "12345678-0026-0000-0000-000000000026")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_dcdc/Converter_DCDC_TRACO_THN-20UIR.step"
+	(model "${KICAD_GITHUB}/3dmodels/power_dcdc/Converter_DCDC_TRACO_THN-20UIR.step"
 		(offset
 			(xyz 0 0 0)
 		)

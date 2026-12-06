@@ -24,13 +24,13 @@
 	(fp_line
 		(start -3.34 -5.36)
 		(end 3.34 -5.36)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 	)
 	(fp_line
 		(start -3.34 5.36)
 		(end 3.34 5.36)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 	)
 	(fp_rect

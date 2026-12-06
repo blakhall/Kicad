@@ -105,7 +105,7 @@
 		(start -6.7 -4.37)
 		(end -5.1 -4.37)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -115,7 +115,7 @@
 		(start 5.1 -4.37)
 		(end 6.7 -4.37)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -125,7 +125,7 @@
 		(start -6.7 4.37)
 		(end -5.1 4.37)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -135,7 +135,7 @@
 		(start 5.1 4.37)
 		(end 6.7 4.37)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -145,7 +145,7 @@
 		(start -6.7 -4.37)
 		(end -6.7 -2.0)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -155,7 +155,7 @@
 		(start -6.7 4.37)
 		(end -6.7 2.0)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -165,7 +165,7 @@
 		(start 6.7 -4.37)
 		(end 6.7 -2.0)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -175,7 +175,7 @@
 		(start 6.7 4.37)
 		(end 6.7 2.0)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -262,7 +262,7 @@
 		(layers "F.Cu" "F.Paste" "F.Mask")
 		(uuid "12345678-0023-0000-0000-000000000023")
 	)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_dcdc/Converter_DCDC_Mornsun_XT-1WR3_SMD.step"
+	(model "${KICAD_GITHUB}/3dmodels/power_dcdc/Converter_DCDC_Mornsun_XT-1WR3_SMD.step"
 		(offset
 			(xyz 0 0 0)
 		)

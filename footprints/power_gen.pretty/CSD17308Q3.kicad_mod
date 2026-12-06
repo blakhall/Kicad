@@ -271,7 +271,7 @@
 		(uuid "db89bd70-7e06-41ac-acd1-efd764888b9b")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_gen/CSD17308Q3.stp"
+	(model "${KICAD_GITHUB}/3dmodels/power_gen/CSD17308Q3.stp"
 		(offset
 			(xyz 0 0 0)
 		)

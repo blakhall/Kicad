@@ -34,14 +34,14 @@
 	(fp_line
 		(start -2.55 -1.8)
 		(end -2.55 1.8)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 		(uuid "3426f09c-37d6-4e34-a1d9-162a147594ed")
 	)
 	(fp_line
 		(start 2.55 -1.8)
 		(end 2.55 1.8)
-		(stroke (width 0.12) (type solid))
+		(stroke (width 0.15) (type solid))
 		(layer "F.SilkS")
 		(uuid "4d977a2d-7eda-4b6e-aa70-922f85c52542")
 	)

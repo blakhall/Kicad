@@ -953,7 +953,7 @@
 		(uuid "851ec802-c723-4a16-a962-6e6ef039d6aa")
 	)
 	(embedded_fonts no)
-	(model "D:/huni/data/github/Kicad/3dmodels/power_gen/infineon-ff6mr12w2m1h-b11-3d-model-pcbdesigndata-en.stp"
+	(model "${KICAD_GITHUB}/3dmodels/power_gen/infineon-ff6mr12w2m1h-b11-3d-model-pcbdesigndata-en.stp"
 		(offset
 			(xyz 0 0 12)
 		)

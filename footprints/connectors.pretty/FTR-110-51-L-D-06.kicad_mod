@@ -10,8 +10,8 @@
     (uuid "af7c4756-ed95-4db6-af61-0d16087c4e60")
     (effects
       (font
-        (size 0.8 0.8)
-        (thickness 0.12))))
+        (size 1 1)
+        (thickness 0.15))))
   (property "Value" "FTR-110-51-L-D-06"
     (at 0 0 0)
     (layer "F.Fab")
@@ -42,7 +42,7 @@
     (start -6.529999 2.3781)
     (end -6.529999 2.7781)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS")
     (uuid "66b36dd2-2a3b-444a-883f-abe7b5da8bce"))
@@ -50,7 +50,7 @@
     (start -6.47 -0.5)
     (end -6.47 0.5)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS")
     (uuid "96550d63-cacf-4033-873e-7f23f57b9f16"))
@@ -58,7 +58,7 @@
     (start 6.47 -0.5)
     (end 6.47 0.5)
     (stroke
-      (width 0.12)
+      (width 0.15)
       (type default))
     (layer "F.SilkS")
     (uuid "2af6c192-80ed-44ae-9561-03fb6d267816"))
