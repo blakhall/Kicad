@@ -34,3 +34,10 @@ Nominal PCB-surface spacing is 5.207 mm from the two seating heights.
 This is not a guaranteed spacer dimension. Stencil recommendation is 0.152 mm
 in the source documents; final solder mask, stencil, process and mechanical
 retention require assembly review. No production board layout is included.
+
+## 40-contact pair, 2026-12-12
+
+FTSH-120-03-L-DV and CLP-120-02-L-D use 20 positions per row. The symbol graphics and passive pin definitions derive from KiCad Connector_Generic:Conn_02x20_Odd_Even. Retain the original KiCad attribution and [library license and exception](https://www.kicad.org/libraries/license/) when redistributing the symbols.
+
+Both use the original center-based 122 family datum with end positions reduced by one pitch on either side. The nominal footprints follow the Samtec FTSH-DV Rev H and CLP-D Rev W layouts. Pad 1 is at (−12.065, 2.032) mm for the header and (12.065, 1.6129) mm for the socket in the KiCad front view. STEP geometry is drawing-derived. Internal spring profiles and bend details are representative. Nominal alignment was checked for all 40 mating positions. Physical tolerances, assembly and contact force require separate verification.
+
